@@ -13,4 +13,6 @@
 
     <!-- Fingerprint enrollment ring radius, keeps the ring above the bottom edge -->
     <integer name="config_udfpsEnrollProgressBar">144</integer>
+
+    <integer name="config_vibration_supported_intensity_levels">3</integer>
 </resources>

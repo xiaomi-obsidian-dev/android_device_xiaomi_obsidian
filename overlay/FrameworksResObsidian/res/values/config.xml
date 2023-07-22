@@ -327,4 +327,10 @@
     <bool name="config_device_vt_available">true</bool>
     <bool name="config_allow_ussd_over_ims">true</bool>
     <bool name="config_sms_ask_every_time_support">true</bool>
+
+    <integer-array name="config_availableColorModes">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </integer-array>
 </resources>

@@ -145,6 +145,10 @@ PRODUCT_PACKAGES += \
     libvisualizeraidl \
     libvolumesw
 
+# Audio effects
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/audio/audio_effects_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects_config.xml
+
 # USB
 PRODUCT_PACKAGES += \
     android.hardware.usb-service.mediatek \

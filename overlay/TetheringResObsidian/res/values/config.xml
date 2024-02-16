@@ -6,7 +6,7 @@
 <resources>
     <!-- Tether interface names -->
     <string-array translatable="false" name="config_tether_ncm_regexs">
-        <item>usb\\d</item>
+        <item>ncm\\d</item>
     </string-array>
     <string-array translatable="false" name="config_tether_usb_regexs">
         <item>rndis\\d</item>
@@ -19,4 +19,5 @@
 
     <bool name="config_tether_enable_legacy_wifi_p2p_dedicated_ip">true</bool>
     <integer name="config_p2p_leases_subnet_prefix_length">0</integer>
+    <integer name="config_tether_usb_functions">1</integer>
 </resources>

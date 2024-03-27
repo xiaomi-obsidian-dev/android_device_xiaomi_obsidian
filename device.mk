@@ -286,6 +286,7 @@ PRODUCT_PACKAGES += \
     ApertureResObsidian \
     CarrierConfigResObsidian \
     FrameworksResObsidian \
+    LineageSettingsResObsidian \
     SettingsResObsidian \
     SystemUIResObsidian \
     TetheringResObsidian \

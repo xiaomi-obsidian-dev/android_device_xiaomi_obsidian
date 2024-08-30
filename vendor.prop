@@ -498,3 +498,7 @@ ro.vendor.mtk_widevine_drm_l3_support=1
 ro.vendor.mtk_world_phone_policy=0
 ro.vendor.radio.max.multisim=dsds
 telephony.active_modems.max_count=2
+
+# Sensors
+ro.vendor.init.sensor.rc=init.sensor_2_0.rc
+vendor.aovstream.scp_pwr_sensor=0

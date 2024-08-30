@@ -63,6 +63,10 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libmnl.so', 'libmnl-mtk.so'),
     'vendor/lib64/libmnl-mtk.so': blob_fixup()
         .fix_soname(),
+    'vendor/lib64/libnotifyaudiohal.so': blob_fixup()
+        .fix_soname(),
+    'vendor/lib64/hw/sensors.elliptic.so': blob_fixup()
+        .fix_soname(),
 }  # fmt: skip
 
 module = ExtractUtilsModule(

@@ -66,6 +66,10 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so',
     ): blob_fixup()
         .replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk.so'),
+    'vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk-mtk.so': blob_fixup()
+        .fix_soname(),
+    'vendor/lib64/android.hardware.power-service-mediatek.so': blob_fixup()
+        .replace_needed('vendor.mediatek.hardware.mtkpower-V2-ndk.so', 'vendor.mediatek.hardware.mtkpower-V2-ndk-mtk.so'),
     'vendor/etc/init/android.hardware.ir-service.example-mtk.rc': blob_fixup()
         .regex_replace('/vendor/bin/hw/android.hardware.ir-service.example', '/vendor/bin/hw/android.hardware.ir-service.example-mtk'),
     'vendor/etc/init/thermal-mediatek.rc': blob_fixup()

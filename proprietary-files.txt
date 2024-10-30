@@ -25,3 +25,8 @@ vendor/mitee/ta/e97c270e-a5c4-4c58-bcd3384a2fa2539e.ta
 vendor/bin/mtk_storageproxyd
 vendor/etc/init/mtk_storageproxyd.rc
 vendor/lib64/libmtk_bsg.so
+
+# Keymint
+vendor/bin/hw/android.hardware.security.keymint@4.0-service.mitee
+vendor/etc/init/android.hardware.security.keymint.mitee@4.0-service.rc
+vendor/etc/vintf/manifest/android.hardware.security.keymint-service.mitee.xml

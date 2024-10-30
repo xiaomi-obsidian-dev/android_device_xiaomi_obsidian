@@ -68,6 +68,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk.so'),
     'vendor/etc/init/android.hardware.ir-service.example-mtk.rc': blob_fixup()
         .regex_replace('/vendor/bin/hw/android.hardware.ir-service.example', '/vendor/bin/hw/android.hardware.ir-service.example-mtk'),
+    'vendor/etc/init/thermal-mediatek.rc': blob_fixup()
+        .regex_replace('/vendor/bin/hw/android.hardware.thermal-service.mediatek', '/vendor/bin/hw/android.hardware.thermal-service.mediatek-mtk'),
     'vendor/lib64/libMiPhotoFilter.so': blob_fixup()
         .clear_symbol_version('AHardwareBuffer_allocate')
         .clear_symbol_version('AHardwareBuffer_describe')

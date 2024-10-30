@@ -289,3 +289,11 @@ on property:persist.vendor.mediatek.fg.log.enable=1
 
 on property:vendor.mtk.md1.status=reset
     setprop persist.vendor.atm.mdmode normal
+
+on boot
+    start mi_thermald
+
+service mi_thermald /vendor/bin/mi_thermald
+    class main
+    user root
+    group system

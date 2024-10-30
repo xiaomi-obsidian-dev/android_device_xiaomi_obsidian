@@ -546,3 +546,7 @@ ro.hardware.fp.fod.touch.ctl.version=2.0
 ro.hardware.fp.mievent=true
 ro.vendor.display.fod_monitor_default_fps=120
 ro.vendor.fod.dimlayer.enable=false
+
+# Thermal
+ro.vendor.display.framework_thermal_dimming=true
+ro.vendor.fps.switch.thermal=true

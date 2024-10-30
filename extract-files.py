@@ -26,6 +26,7 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/hw/hwcomposer.mtk_common.so',
         'vendor/lib64/hw/mt6789/android.hardware.graphics.allocator-V2-mediatek.so',
         'vendor/lib64/hw/mt6789/mapper.mediatek.so',
+        'vendor/lib64/libcodec2_fsr.so',
         'vendor/lib64/libgpud.so',
         'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so',
     ): blob_fixup()

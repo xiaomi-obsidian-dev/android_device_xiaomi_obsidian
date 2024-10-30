@@ -336,8 +336,6 @@ vendor/lib64/soundfx/libspatializeraidl.so
 vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so:vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk.so
 vendor/lib64/vendor.mediatek.hardware.gpuserv-V2-ndk.so
 vendor/lib64/vendor.mediatek.hardware.mbrain-V6-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkpower-V3-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkpower_applist-V3-ndk.so
 vendor/lib64/android.hardware.audio.core-impl-mediatek.so;DISABLE_DEPS
 vendor/lib64/libaudio_aidl_conversion_common_ndk.so:vendor/lib64/libaudio_aidl_conversion_common_ndk-mtk.so;DISABLE_DEPS
 vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so
@@ -1966,27 +1964,10 @@ vendor/etc/thermal/thermal_policy_02.conf
 vendor/etc/thermal/thermal_policy_08.conf
 
 # Power
-vendor/bin/hw/vendor.mediatek.hardware.mtkpower-service.mediatek
-vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc
-vendor/bin/hw/vendor.mediatek.hardware.mtkpower_applist-service.mediatek
-vendor/etc/init/mtkpower_applist-mtk-default.rc
 vendor/bin/fpsgo
 vendor/etc/init/fpsgo.rc
-vendor/etc/vintf/manifest/power-mediatek.xml
-vendor/etc/vintf/manifest/mtkpower_applist-mtk-default.xml
-vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-init.rc
-vendor/etc/power_app_cfg.xml
-vendor/etc/powercontable.xml
-vendor/etc/powerscntbl.xml
-vendor/lib64/hw/vendor.mediatek.hardware.mtkpower-aidl-impl.so
 vendor/lib/libperfctl_vendor.so;MODULE_SUFFIX=_stock
 vendor/lib64/libperfctl_vendor.so;MODULE_SUFFIX=_stock
-vendor/lib64/lib_power_applist.so
-vendor/lib64/libpower_timer.so
-vendor/lib64/libpowerhal.so
-vendor/lib64/vendor.mediatek.framework.mtksf_ext-V7-ndk.so
-vendor/lib64/android.hardware.power-service-mediatek.so
-vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk.so:vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk-mtk.so
 
 # Charging
 vendor/bin/hw/vendor.xiaomi.hardware.micharge-service

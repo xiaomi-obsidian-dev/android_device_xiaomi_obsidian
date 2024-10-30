@@ -283,6 +283,7 @@ on boot
 
 on property:sys.boot_completed=1
     swapon_all /vendor/etc/fstab.mt6789
+    setprop vendor.powerhal.init 1
 
     write /sys/block/sdc/queue/iostats 1
     write /sys/block/sdc/queue/read_ahead_kb 512

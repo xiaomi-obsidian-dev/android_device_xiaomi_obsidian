@@ -100,7 +100,6 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libspeech_enh_lib.so',
         'vendor/lib64/libtinyxml2-mtk.so',
         'vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk.so',
-        'vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk-mtk.so',
     ): blob_fixup()
         .fix_soname(),
     (
@@ -136,8 +135,6 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libbluetooth_audio_session_aidl_mtk.so',
     ): blob_fixup()
         .replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk.so'),
-    'vendor/lib64/android.hardware.power-service-mediatek.so': blob_fixup()
-        .replace_needed('vendor.mediatek.hardware.mtkpower-V2-ndk.so', 'vendor.mediatek.hardware.mtkpower-V2-ndk-mtk.so'),
     'vendor/etc/init/android.hardware.ir-service.example-mtk.rc': blob_fixup()
         .regex_replace('/vendor/bin/hw/android.hardware.ir-service.example', '/vendor/bin/hw/android.hardware.ir-service.example-mtk'),
     'vendor/etc/init/thermal-mediatek.rc': blob_fixup()
@@ -200,8 +197,6 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl',
         'vendor/lib/librt_extamp_intf.so',
         'vendor/lib64/hw/displayfeature.default.so',
-        'vendor/lib64/lib_power_applist.so',
-        'vendor/lib64/libpowerhal.so',
         'vendor/lib64/libpqxmlflagparser.so',
         'vendor/lib64/libpqxmlparser.so',
         'vendor/lib64/librt_extamp_intf.so',

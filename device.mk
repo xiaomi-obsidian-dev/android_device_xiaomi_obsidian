@@ -341,6 +341,13 @@ PRODUCT_COPY_FILES += \
     $(foreach f,focaltech_ts_fw_tianma.bin goodix_cfg_group_csot.bin goodix_cfg_group_vsn.bin gt9916_ts_fw_csot.bin gt9916_ts_fw_vsn.bin, \
         vendor/xiaomi/obsidian/proprietary/vendor/firmware/$(f):$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/$(f))
 
+# Power
+PRODUCT_PACKAGES += \
+    android.hardware.power-service.lineage-libperfmgr
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
+
 # Runtime loaded libraries
 PRODUCT_PACKAGES += \
     android.hardware.sensors@1.0.vendor \
@@ -363,6 +370,9 @@ include $(LOCAL_PATH)/vendor_logtag.mk
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
+    hardware/google/interfaces \
+    hardware/google/pixel/power-libperfmgr \
+    hardware/lineage/interfaces/power-libperfmgr \
     hardware/mediatek \
     hardware/mediatek/libion_mtk \
     hardware/mediatek/libmtkperf_client \

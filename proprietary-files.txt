@@ -1958,3 +1958,24 @@ vendor/etc/thermal/thermal_mtbf.conf
 vendor/etc/thermal/thermal_policy_00.conf
 vendor/etc/thermal/thermal_policy_02.conf
 vendor/etc/thermal/thermal_policy_08.conf
+
+# Power
+vendor/bin/hw/vendor.mediatek.hardware.mtkpower-service.mediatek
+vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc
+vendor/bin/hw/vendor.mediatek.hardware.mtkpower_applist-service.mediatek
+vendor/etc/init/mtkpower_applist-mtk-default.rc
+vendor/bin/fpsgo
+vendor/etc/init/fpsgo.rc
+vendor/etc/vintf/manifest/power-mediatek.xml
+vendor/etc/vintf/manifest/mtkpower_applist-mtk-default.xml
+vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-init.rc
+vendor/etc/power_app_cfg.xml
+vendor/etc/powercontable.xml
+vendor/etc/powerscntbl.xml
+vendor/lib64/hw/vendor.mediatek.hardware.mtkpower-aidl-impl.so
+vendor/lib64/lib_power_applist.so
+vendor/lib64/libpower_timer.so
+vendor/lib64/libpowerhal.so
+vendor/lib64/vendor.mediatek.framework.mtksf_ext-V7-ndk.so
+vendor/lib64/android.hardware.power-service-mediatek.so
+vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk.so:vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk-mtk.so

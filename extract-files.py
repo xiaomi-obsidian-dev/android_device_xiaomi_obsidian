@@ -18,6 +18,10 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
+    'vendor/lib64/mt6789/libmtkcam_hal_aidl_common.so': blob_fixup()
+        .remove_needed('android.hardware.camera.common-V2-ndk.so'),
+    'vendor/lib64/mt6789/libmtkcam_grallocutils.so': blob_fixup()
+        .replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
     (
         'vendor/bin/hw/mt6789/android.hardware.graphics.allocator-V2-service-mediatek.mt6789',
         'vendor/lib/hw/mt6789/mapper.mediatek.so',
@@ -28,11 +32,14 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/hw/mt6789/mapper.mediatek.so',
         'vendor/lib64/libcodec2_fsr.so',
         'vendor/lib64/libgpud.so',
+        'vendor/lib64/vendor.mediatek.hardware.camera.isphal-V1-ndk.so',
+        'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V3-ndk.so',
         'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so',
     ): blob_fixup()
         .replace_needed('android.hardware.graphics.common-V6-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
     (
         'vendor/lib64/hw/mt6789/vendor.mediatek.hardware.pq_aidl-impl.so',
+        'vendor/lib64/mt6789/libcam.utils.sensorprovider.so',
     ): blob_fixup()
         .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so'),
     'vendor/lib64/libaudio_aidl_conversion_common_ndk-mtk.so': blob_fixup()
@@ -58,6 +65,25 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so',
     ): blob_fixup()
         .replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk.so'),
+    'vendor/lib64/libMiPhotoFilter.so': blob_fixup()
+        .clear_symbol_version('AHardwareBuffer_allocate')
+        .clear_symbol_version('AHardwareBuffer_describe')
+        .clear_symbol_version('AHardwareBuffer_isSupported')
+        .clear_symbol_version('AHardwareBuffer_lockPlanes')
+        .clear_symbol_version('AHardwareBuffer_release')
+        .clear_symbol_version('AHardwareBuffer_unlock'),
+    'vendor/lib64/libTrueSight.so': blob_fixup()
+        .clear_symbol_version('AHardwareBuffer_allocate')
+        .clear_symbol_version('AHardwareBuffer_describe')
+        .clear_symbol_version('AHardwareBuffer_lock')
+        .clear_symbol_version('AHardwareBuffer_lockPlanes')
+        .clear_symbol_version('AHardwareBuffer_release')
+        .clear_symbol_version('AHardwareBuffer_unlock'),
+    'vendor/lib64/libmorpho_Ldc.so': blob_fixup()
+        .clear_symbol_version('AHardwareBuffer_acquire')
+        .clear_symbol_version('AHardwareBuffer_describe')
+        .clear_symbol_version('AHardwareBuffer_lockPlanes')
+        .clear_symbol_version('AHardwareBuffer_unlock'),
     'vendor/bin/mnld': blob_fixup()
         .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so')
         .replace_needed('libmnl.so', 'libmnl-mtk.so'),
@@ -67,6 +93,8 @@ blob_fixups: blob_fixups_user_type = {
         .fix_soname(),
     'vendor/lib64/hw/sensors.elliptic.so': blob_fixup()
         .fix_soname(),
+    'vendor/lib64/libmorpho_video_stabilizer.so': blob_fixup()
+        .add_needed('libutils.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(

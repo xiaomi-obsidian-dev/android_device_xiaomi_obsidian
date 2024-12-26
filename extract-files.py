@@ -31,7 +31,9 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so',
     ): blob_fixup()
         .replace_needed('android.hardware.graphics.common-V6-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
-    'vendor/lib64/hw/mt6789/vendor.mediatek.hardware.pq_aidl-impl.so': blob_fixup()
+    (
+        'vendor/lib64/hw/mt6789/vendor.mediatek.hardware.pq_aidl-impl.so',
+    ): blob_fixup()
         .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so'),
     'vendor/lib64/libaudio_aidl_conversion_common_ndk-mtk.so': blob_fixup()
         .fix_soname(),
@@ -56,6 +58,11 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so',
     ): blob_fixup()
         .replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk.so'),
+    'vendor/bin/mnld': blob_fixup()
+        .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so')
+        .replace_needed('libmnl.so', 'libmnl-mtk.so'),
+    'vendor/lib64/libmnl-mtk.so': blob_fixup()
+        .fix_soname(),
 }  # fmt: skip
 
 module = ExtractUtilsModule(

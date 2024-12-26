@@ -1559,3 +1559,9 @@ vendor/lib64/tms-cos-dl-ree.so
 vendor/lib64/tms-utils.so
 vendor/lib64/vendor.mediatek.hardware.mtkradioex.sim-V1-ndk.so
 vendor/lib64/vendor.tms.tmsnfc_aidl-V1-ndk.so
+
+# ConsumerIR
+vendor/bin/hw/android.hardware.ir-service.example:vendor/bin/hw/android.hardware.ir-service.example-mtk
+vendor/etc/init/android.hardware.ir-service.example.rc:vendor/etc/init/android.hardware.ir-service.example-mtk.rc
+vendor/etc/vintf/manifest/android.hardware.ir-service.example.xml:vendor/etc/vintf/manifest/android.hardware.ir-service.example-obsidian.xml
+vendor/lib64/hw/consumerir.common.so

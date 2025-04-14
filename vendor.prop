@@ -102,3 +102,13 @@ ro.vendor.audio.us.proximity_waitfornegative_feature=true
 ro.vendor.audio_para_version=O6-AudioParam-global-V01-20250728
 ro.vendor.mtk_audio_tuning_tool_ver=V1
 ro.vendor.mtk_hifiaudio_support=1
+
+# Media
+debug.mediatek.appgamepq_compress=1
+debug.mediatek.disp_decompress=1
+debug.stagefright.c2inputsurface=-1
+media.c2.dmabuf.padding=3072
+media.c2.hal.selection=aidl
+ro.vendor.mtk.c2.vdec.fmt.support.level=1
+vendor.media.heif.feature.off=1
+vendor.media.heif.highThreshold=20

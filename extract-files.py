@@ -32,6 +32,29 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.hardware.graphics.common-V6-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
     'vendor/lib64/hw/mt6789/vendor.mediatek.hardware.pq_aidl-impl.so': blob_fixup()
         .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so'),
+    'vendor/lib64/libaudio_aidl_conversion_common_ndk-mtk.so': blob_fixup()
+        .fix_soname(),
+    (
+        'vendor/bin/hw/android.hardware.audio.service-aidl.mediatek',
+        'vendor/lib64/hw/android.hardware.audio.effect.aidl-impl-mediatek.so',
+        'vendor/lib64/hw/android.hardware.soundtrigger3-impl.so',
+        'vendor/lib64/soundfx/libaecsw_mtk.so',
+        'vendor/lib64/soundfx/libagc1sw_mtk.so',
+        'vendor/lib64/soundfx/libagc2sw_mtk.so',
+        'vendor/lib64/soundfx/libnssw_mtk.so',
+        'vendor/lib64/soundfx/libpreprocessingaidl_mtk.so',
+        'vendor/lib64/soundfx/libspatializeraidl.so',
+        'vendor/lib64/android.hardware.audio.core-impl-mediatek.so',
+    ): blob_fixup()
+        .replace_needed('libaudio_aidl_conversion_common_ndk.so', 'libaudio_aidl_conversion_common_ndk-mtk.so'),
+    'vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk.so': blob_fixup()
+        .fix_soname(),
+    (
+        'vendor/lib64/hw/audio.primary.mediatek.so',
+        'vendor/lib64/libbluetooth_audio_session_aidl_mtk.so',
+        'vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so',
+    ): blob_fixup()
+        .replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(

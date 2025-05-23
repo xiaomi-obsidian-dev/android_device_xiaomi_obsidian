@@ -88,6 +88,45 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.touchscreen.multitouch.distinct.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.touchscreen.multitouch.distinct.xml \
     frameworks/native/data/etc/android.hardware.touchscreen.multitouch.jazzhand.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml
 
+# Audio blob dependencies
+PRODUCT_PACKAGES += \
+    android.hardware.audio.common@5.0.vendor \
+    android.hardware.audio.core-V3-ndk.vendor \
+    android.hardware.audio.core.sounddose-V3-ndk.vendor \
+    android.hardware.audio.effect-V2-ndk.vendor \
+    android.hardware.bluetooth.audio-V4-ndk.vendor \
+    android.hardware.bluetooth.audio-V5-ndk.vendor \
+    android.hardware.common-V2-ndk.vendor \
+    android.hardware.common.fmq-V1-ndk.vendor \
+    android.hardware.soundtrigger3-V3-ndk.vendor \
+    android.media.audio.common.types-V4-ndk.vendor \
+    libaedv \
+    libalsautils.vendor \
+    libalsautilsv2.vendor \
+    libaudioaidlcommon.vendor \
+    libaudioutils.vendor \
+    libbase.vendor \
+    libcutils.vendor \
+    libdrm.vendor \
+    libfmq.vendor \
+    libhardware.vendor \
+    libhardware_legacy.vendor \
+    libhidlbase.vendor \
+    libhidltransport.vendor \
+    libhwbinder.vendor \
+    libladder \
+    libmedia_helper.vendor \
+    libnbaio_mono \
+    libprocessgroup.vendor \
+    libstagefright_foundation.vendor \
+    libtinyalsa.vendor \
+    libtinyalsav2.vendor \
+    libtinycompress \
+    libtinyxml2.vendor \
+    libutils.vendor \
+    libutilscallstack.vendor \
+    libxml2.vendor
+
 # Audio
 PRODUCT_PACKAGES += \
     libbassboostsw \

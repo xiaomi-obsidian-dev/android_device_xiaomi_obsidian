@@ -39,6 +39,7 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.hardware.graphics.common-V6-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
     (
         'vendor/lib64/hw/mt6789/vendor.mediatek.hardware.pq_aidl-impl.so',
+        'vendor/lib64/libmifpext.so',
         'vendor/lib64/mt6789/libcam.utils.sensorprovider.so',
     ): blob_fixup()
         .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so'),

@@ -189,6 +189,19 @@ on early-boot
     chmod 0664 /sys/class/leds/lcd-backlight/led_type
     chown system system /sys/class/leds/lcd-backlight/led_type
 
+# Fingerprint local HBM
+on boot
+    chown system system /sys/class/mi_display/disp-DSI-0/disp_param
+    chmod 0664 /sys/class/mi_display/disp-DSI-0/disp_param
+    chown system system /sys/class/mi_display/disp-DSI-0/wp_info
+    chmod 0664 /sys/class/mi_display/disp-DSI-0/wp_info
+    chown system system /sys/class/mi_display/disp-DSI-0/panel_info
+    chmod 0664 /sys/class/mi_display/disp-DSI-0/panel_info
+
+on post-fs-data
+    mkdir /data/vendor/mitee 0755 system system
+    restorecon_recursive /data/vendor/mitee
+
 on boot
     write /proc/sys/vm/dirty_writeback_centisecs 300
     write /sys/power/pm_freeze_timeout 2000

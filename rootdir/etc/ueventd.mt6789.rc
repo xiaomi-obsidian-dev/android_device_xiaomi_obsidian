@@ -98,3 +98,10 @@
 # Miscellaneous
 /sys/kernel/ccci         md1_postfix      0644 radio    radio
 /dev/RT_Monitor                                  0660   system       system
+
+# Display feature
+subsystem mi_display
+    devname uevent_devpath
+    dirname /dev/mi_display
+
+/dev/mi_display/*                                0666   root         graphics

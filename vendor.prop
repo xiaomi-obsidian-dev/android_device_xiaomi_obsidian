@@ -502,3 +502,10 @@ telephony.active_modems.max_count=2
 # Sensors
 ro.vendor.init.sensor.rc=init.sensor_2_0.rc
 vendor.aovstream.scp_pwr_sensor=0
+
+# NFC
+persist.vendor.tms.nfc.log=55
+ro.vendor.nfc.dispatch_optim=1
+ro.vendor.nfc.repair=1
+ro.vendor.nfc.wallet_fusion=1
+ro.vendor.se.type=HCE,UICC

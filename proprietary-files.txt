@@ -1909,3 +1909,16 @@ vendor/etc/init/touch_boost.rc
 vendor/odm/bin/toucheventcheck:odm/bin/toucheventcheck
 vendor/odm/etc/init.panel_info.sh:odm/etc/init.panel_info.sh
 vendor/lib64/vendor.xiaomi.hw.touchfeature-V1-ndk.so
+
+# Fingerprint
+vendor/bin/hw/android.hardware.biometrics.fingerprint-service.odm
+vendor/etc/init/fingerprint-odm.rc
+vendor/odm/lib64/hw/fingerprint.goodix_fod.so:odm/lib64/hw/fingerprint.goodix_fod.so
+vendor/odm/lib64/hw/fingerprint.jiiov.so:odm/lib64/hw/fingerprint.jiiov.so
+vendor/etc/vintf/manifest/fingerprint-odm.xml
+vendor/etc/vintf/manifest/fp-aidl.xml
+vendor/lib64/hw/anc.hal.so
+vendor/lib64/hw/libgf_hal.so
+vendor/lib64/libmifpext.so
+vendor/lib64/vendor.xiaomi.hardware.fingerprintextension-V1-ndk.so
+vendor/lib64/vendor.xiaomi.hardware.fx.tunnel-V1-ndk.so

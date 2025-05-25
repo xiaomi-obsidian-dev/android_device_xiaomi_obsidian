@@ -1535,3 +1535,27 @@ vendor/lib64/vendor.mediatek.hardware.pq@2.9.so
 vendor/lib64/vendor.mediatek.hardware.pq_aidl-V3-ndk.so
 vendor/lib64/vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk.so
 vendor/lib64/hw/mt6789/android.hardware.camera.provider@2.6-impl-mediatek.so;SYMLINK=vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so
+
+# NFC
+vendor/bin/hw/android.hardware.nfc-service-tms
+vendor/etc/init/nfc-service-tms.rc
+vendor/bin/hw/android.hardware.secure_element@1.2-service-mediatek
+vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc
+vendor/etc/libese-tms.conf
+vendor/etc/libnfc-nci.conf
+vendor/etc/libnfc-tms.conf
+vendor/etc/libnfc-tms_RF.conf
+vendor/etc/libnfc-tms_RF_EC2.conf
+vendor/etc/libnfc-tms_RF_GB1.conf
+vendor/etc/libnfc-tms_RF_THN31P.conf
+vendor/etc/nfcee_access.xml
+vendor/etc/init/init.miodm_obsidian.nfc.rc
+vendor/etc/vintf/manifest/nfc-service-tms.xml
+vendor/lib64/7816-3-T1.so
+vendor/lib64/libtms_log_record.so
+vendor/lib64/nfc_nci.thn31nfc.tms.so
+vendor/lib64/tms-cos-dl-common.so
+vendor/lib64/tms-cos-dl-ree.so
+vendor/lib64/tms-utils.so
+vendor/lib64/vendor.mediatek.hardware.mtkradioex.sim-V1-ndk.so
+vendor/lib64/vendor.tms.tmsnfc_aidl-V1-ndk.so

@@ -153,4 +153,9 @@
         <name>vendor.mediatek.hardware.camera.bgservice</name>
         <fqname>IBGService/default</fqname>
     </hal>
+    <hal format="aidl">
+        <name>android.hardware.secure_element</name>
+        <fqname>ISecureElement/SIM1</fqname>
+        <fqname>ISecureElement/SIM2</fqname>
+    </hal>
 </manifest>

@@ -18,6 +18,8 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
+    'vendor/etc/init/init.miodm_obsidian.nfc.rc': blob_fixup()
+        .regex_replace('    mkdir /data/vendor 0777 nfc nfc\n', ''),
     'vendor/lib64/mt6789/libmtkcam_hal_aidl_common.so': blob_fixup()
         .remove_needed('android.hardware.camera.common-V2-ndk.so'),
     'vendor/lib64/mt6789/libmtkcam_grallocutils.so': blob_fixup()

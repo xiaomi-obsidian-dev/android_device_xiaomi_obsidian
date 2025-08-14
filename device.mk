@@ -177,6 +177,10 @@ PRODUCT_PACKAGES += \
     wpa_supplicant \
     wpa_supplicant.conf
 
+# Bluetooth
+PRODUCT_PACKAGES += \
+    android.hardware.bluetooth-service.mediatek
+
 # USB
 PRODUCT_PACKAGES += \
     android.hardware.usb-service.mediatek \

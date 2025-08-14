@@ -395,3 +395,7 @@ vendor/lib64/vendor.mediatek.hardware.nvram-V1-ndk.so
 # Wi-Fi
 vendor/etc/wifi/p2p_supplicant_overlay.conf
 vendor/etc/wifi/wpa_supplicant_overlay.conf
+
+# Bluetooth
+vendor/lib64/libbluetooth_mtk.so
+vendor/lib64/libbt-vendor.so

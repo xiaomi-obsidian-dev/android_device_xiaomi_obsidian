@@ -14,4 +14,6 @@
 
     <!-- Keeps the charging text below the UDFPS sensor -->
     <dimen name="keyguard_indication_margin_bottom">12dp</dimen>
+
+    <dimen name="max_shade_window_blur_radius">23dp</dimen>
 </resources>

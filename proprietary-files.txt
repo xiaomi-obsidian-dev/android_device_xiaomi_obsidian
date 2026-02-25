@@ -399,3 +399,17 @@ vendor/etc/wifi/wpa_supplicant_overlay.conf
 # Bluetooth
 vendor/lib64/libbluetooth_mtk.so
 vendor/lib64/libbt-vendor.so
+
+# Connectivity firmware
+vendor/firmware/BT_FW.cfg
+vendor/firmware/WIFI_RAM_CODE_soc2_2_1d_1.bin
+vendor/firmware/WIFI_RAM_CODE_soc2_2_1e_1.bin
+vendor/firmware/WMT_SOC.cfg
+vendor/firmware/connfem.cfg
+vendor/firmware/soc2_2_ram_bt_1d_1_hdr.bin
+vendor/firmware/soc2_2_ram_bt_1e_1_hdr.bin
+vendor/firmware/soc2_2_ram_mcu_1d_1_hdr.bin
+vendor/firmware/soc2_2_ram_mcu_1e_1_hdr.bin
+vendor/firmware/soc2_2_ram_wifi_1d_1_hdr.bin
+vendor/firmware/soc2_2_ram_wifi_1e_1_hdr.bin
+vendor/firmware/wifi.cfg

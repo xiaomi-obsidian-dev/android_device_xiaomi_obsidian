@@ -173,6 +173,7 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
     hostapd \
     libwifi-hal-mediatek \
+    wlan_assistant \
     wpa_supplicant \
     wpa_supplicant.conf
 

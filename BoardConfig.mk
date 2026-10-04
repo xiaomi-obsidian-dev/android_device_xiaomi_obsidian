@@ -93,6 +93,7 @@ BOARD_USES_GENERIC_KERNEL_IMAGE := true
 BOARD_KERNEL_CMDLINE := bootopt=64S3,32N2,64N2
 
 BOARD_BOOTCONFIG := \
+    androidboot.serialconsole=0 \
     kernel.rcu_nocbs=all \
     kernel.rcutree.enable_rcu_lazy=1 \
     kernel.rcupdate.rcu_cpu_stall_cputime=1

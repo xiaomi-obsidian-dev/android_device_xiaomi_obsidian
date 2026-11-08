@@ -288,6 +288,7 @@ PRODUCT_PACKAGES += \
     ApertureResObsidian \
     CarrierConfigResObsidian \
     FrameworksResObsidian \
+    Launcher3ResObsidian \
     LineageSettingsResObsidian \
     SettingsResObsidian \
     SystemUIResObsidian \

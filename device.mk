@@ -170,7 +170,9 @@ PRODUCT_PACKAGES += \
 
 # Wi-Fi
 PRODUCT_PACKAGES += \
+    android.hardware.wifi-service \
     hostapd \
+    libwifi-hal-mediatek \
     wpa_supplicant \
     wpa_supplicant.conf
 
@@ -216,4 +218,5 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/mediatek \
     hardware/mediatek/libion_mtk \
-    hardware/mediatek/libmtkperf_client
+    hardware/mediatek/libmtkperf_client \
+    hardware/mediatek/wlan/wifi_hal

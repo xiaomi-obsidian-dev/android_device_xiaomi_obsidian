@@ -194,3 +194,6 @@ ENABLE_VENDOR_RIL_SERVICE := true
 
 # Proprietary blobs
 include vendor/xiaomi/obsidian/BoardConfigVendor.mk
+
+# SEPolicy
+include device/mediatek/sepolicy_vndr/SEPolicy.mk

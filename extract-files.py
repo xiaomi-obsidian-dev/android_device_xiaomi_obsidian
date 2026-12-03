@@ -4,6 +4,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+from extract_utils.fixups_lib import (
+    lib_fixups,
+    lib_fixups_user_type,
+)
 from extract_utils.fixups_blob import (
     blob_fixup,
     blob_fixups_user_type,
@@ -15,7 +19,25 @@ from extract_utils.main import (
 
 namespace_imports = [
     'device/xiaomi/obsidian',
+    'hardware/mediatek',
+    'hardware/mediatek/libion_mtk',
+    'hardware/mediatek/libmtkperf_client',
 ]
+
+
+def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
+    return f'{lib}_{partition}' if partition == 'vendor' else None
+
+
+def lib_fixup_mtk_suffix(lib: str, *args, **kwargs):
+    return f'{lib}_mtk'
+
+
+lib_fixups: lib_fixups_user_type = {
+    **lib_fixups,
+    ('libformatter', 'libsink'): lib_fixup_mtk_suffix,
+    ('vendor.mediatek.hardware.videotelephony-V1-ndk',): lib_fixup_vendor_suffix,
+}
 
 blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/mt6789/libmtkcam_hal_aidl_common.so': blob_fixup()
@@ -111,6 +133,7 @@ module = ExtractUtilsModule(
     'xiaomi',
     blob_fixups=blob_fixups,
     namespace_imports=namespace_imports,
+    lib_fixups=lib_fixups,
 )
 
 if __name__ == '__main__':

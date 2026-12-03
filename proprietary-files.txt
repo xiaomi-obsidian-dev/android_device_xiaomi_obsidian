@@ -1979,3 +1979,15 @@ vendor/lib64/libpowerhal.so
 vendor/lib64/vendor.mediatek.framework.mtksf_ext-V7-ndk.so
 vendor/lib64/android.hardware.power-service-mediatek.so
 vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk.so:vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk-mtk.so
+
+# Charging
+vendor/bin/hw/vendor.xiaomi.hardware.micharge-service
+vendor/etc/vintf/manifest/vendor.xiaomi.hardware.micharge.xml
+vendor/etc/init/vendor.xiaomi.hardware.micharge-service.rc
+vendor/bin/batterysecret
+vendor/etc/init/init.batterysecret.rc
+vendor/lib64/vendor.xiaomi.hardware.micharge-V2-ndk.so
+vendor/bin/fuelgauged
+vendor/etc/init/fuelgauged_init.rc
+vendor/bin/fuelgauged_nvram
+vendor/etc/init/fuelgauged_nvram_init.rc

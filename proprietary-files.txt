@@ -371,3 +371,12 @@ vendor/lib64/mt6789/libvpudv3a_vcodec.so;SYMLINK=vendor/lib64/libvpudv3a_vcodec.
 # DRM
 vendor/apex/com.google.android.widevine.nonupdatable.apex
 vendor/lib64/liboemcrypto.so
+
+# Connectivity
+vendor/bin/stp_dump3
+vendor/bin/wmt_launcher
+vendor/bin/wmt_loader
+vendor/etc/init/init.bt_drv.rc
+vendor/etc/init/init.gps_drv.rc
+vendor/etc/init/init.wlan_drv.rc
+vendor/etc/init/init.wmt_drv.rc

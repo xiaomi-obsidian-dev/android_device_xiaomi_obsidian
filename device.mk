@@ -247,6 +247,17 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml
 
+# Overlays
+ENABLE_VENDOR_RIL_SERVICE := true
+# Read by mssi.mk, before BoardConfig.mk is
+TARGET_BOARD_PLATFORM := mt6789
+$(call inherit-product, hardware/mediatek/overlay/mssi.mk)
+
+PRODUCT_PACKAGES += \
+    FrameworksResObsidian \
+    SystemUIResObsidian \
+    WifiResObsidian
+
 # USB
 PRODUCT_PACKAGES += \
     android.hardware.usb-service.mediatek \

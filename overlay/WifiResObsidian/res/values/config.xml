@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <item name="config_showConfirmationDialogForThirdPartyAppsEnablingWifi" type="bool">false</item>
+    <item name="config_wifi5ghzSupport" type="bool">true</item>
+    <item name="config_wifiAllowInsecureEnterpriseConfigurationsForSettingsAndSUW" type="bool">true</item>
+    <item name="config_wifiAllowMultipleNetworksOnSameAwareNdi" type="bool">true</item>
+    <item name="config_wifiDisableUnwantedNetworkOnLowRssi" type="bool">true</item>
+    <item name="config_wifiDppAkmSupported" type="bool">true</item>
+    <item name="config_wifiEnableApfOnNonPrimarySta" type="bool">true</item>
+    <item name="config_wifiEnableLinkedNetworkRoaming" type="bool">false</item>
+    <item name="config_wifiNetworkCentricQosPolicyFeatureEnabled" type="bool">true</item>
+    <item name="config_wifiP2pGoIpAddressAllocationInEapolFrames" type="bool">true</item>
+    <item name="config_wifiSaeH2eSupported" type="bool">true</item>
+    <item name="config_wifiSoftapIeee80211axSupported" type="bool">true</item>
+    <item name="config_wifiSoftapOweSupported" type="bool">true</item>
+    <item name="config_wifiSoftapOweTransitionSupported" type="bool">true</item>
+    <item name="config_wifiUpdateCountryCodeFromScanResultGeneric" type="bool">true</item>
+    <item name="config_wifi_background_scan_support" type="bool">true</item>
+    <item name="config_wifi_connected_mac_randomization_supported" type="bool">true</item>
+    <item name="config_wifi_fast_bss_transition_enabled" type="bool">true</item>
+    <item name="config_wifi_p2p_mac_randomization_supported" type="bool">true</item>
+    <item name="config_wifi_softap_acs_supported" type="bool">true</item>
+    <item name="config_wifi_softap_ieee80211ac_supported" type="bool">true</item>
+    <item name="config_wifi_softap_sae_supported" type="bool">true</item>
+    <item name="config_disconnectedP2pIfaceLowPriorityTimeoutMs" type="integer">0</item>
+    <item name="config_wifiDelayDisconnectOnImsLostMs" type="integer">1500</item>
+    <item name="config_wifiDisableReasonAssociationRejectionThreshold" type="integer">5</item>
+    <item name="config_wifiDisableReasonAuthenticationFailureThreshold" type="integer">5</item>
+    <item name="config_wifiMaxNumWifiConfigurations" type="integer">1000</item>
+    <item name="config_wifiPnoScanIntervalMultiplier" type="integer">6</item>
+    <item name="config_wifiVerboseLoggingAlwaysOnLevel" type="integer">1</item>
+    <item name="config_wifi_tcp_buffers" type="string">524288,1048576,16777216,262144,524288,16777216</item>
+</resources>

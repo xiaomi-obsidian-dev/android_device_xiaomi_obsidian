@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="rounded_corner_radius">70px</dimen>
+    <dimen name="rounded_corner_radius_top">70px</dimen>
+    <dimen name="rounded_corner_radius_bottom">70px</dimen>
+    <dimen name="status_bar_height_default">110px</dimen>
+    <dimen name="status_bar_height_portrait">110px</dimen>
+    <string name="config_mainBuiltInDisplayCutout">M 0,0 H -30 V 110 H 30 V 0 H 0 Z</string>
+    <string name="config_mainDisplayShape">M20 0h1040s20 0 20 20v2360s0 20 -20 20h-1040s-20 0 -20 -20v-2360s0 -20 20 -20</string>
+    <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
+    <bool name="config_powerDecoupleInteractiveModeFromDisplay">true</bool>
+    <bool name="config_showNavigationBar">true</bool>
+    <bool name="config_supportsCamToggle">true</bool>
+    <bool name="config_supportsMicToggle">true</bool>
+    <bool name="config_unplugTurnsOnScreen">true</bool>
+    <integer name="config_num_physical_slots">2</integer>
+    <string name="config_displayLightSensorType">android.sensor.light</string>
+    <bool name="config_enableAutoPowerModes">true</bool>
+    <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.0747435</item>
+    <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.00170982</item>
+    <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1</item>
+    <item name="config_screenBrightnessDimFloat" format="float" type="dimen">0.00170982</item>
+    <integer-array name="config_autoBrightnessLevels">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+        <item>25</item>
+        <item>26</item>
+        <item>27</item>
+        <item>28</item>
+        <item>29</item>
+        <item>30</item>
+        <item>35</item>
+        <item>40</item>
+        <item>45</item>
+        <item>50</item>
+        <item>55</item>
+        <item>60</item>
+        <item>65</item>
+        <item>70</item>
+        <item>75</item>
+        <item>80</item>
+        <item>85</item>
+        <item>90</item>
+        <item>95</item>
+        <item>100</item>
+        <item>120</item>
+        <item>140</item>
+        <item>160</item>
+        <item>180</item>
+        <item>200</item>
+        <item>220</item>
+        <item>240</item>
+        <item>260</item>
+        <item>280</item>
+        <item>300</item>
+        <item>320</item>
+        <item>340</item>
+        <item>360</item>
+        <item>380</item>
+        <item>400</item>
+        <item>420</item>
+        <item>440</item>
+        <item>460</item>
+        <item>480</item>
+        <item>500</item>
+        <item>600</item>
+        <item>700</item>
+        <item>900</item>
+        <item>1100</item>
+        <item>1300</item>
+        <item>1500</item>
+        <item>1700</item>
+        <item>1900</item>
+        <item>2000</item>
+        <item>2500</item>
+        <item>3000</item>
+        <item>3500</item>
+        <item>4000</item>
+        <item>4500</item>
+        <item>5000</item>
+        <item>5500</item>
+        <item>6000</item>
+        <item>6500</item>
+        <item>7000</item>
+        <item>7500</item>
+        <item>8000</item>
+        <item>8500</item>
+        <item>9000</item>
+        <item>9500</item>
+        <item>10000</item>
+        <item>10500</item>
+        <item>11000</item>
+        <item>11500</item>
+        <item>12000</item>
+        <item>12500</item>
+        <item>13000</item>
+        <item>13500</item>
+        <item>14000</item>
+        <item>14500</item>
+        <item>15000</item>
+        <item>16000</item>
+        <item>17000</item>
+        <item>18000</item>
+        <item>19000</item>
+        <item>20000</item>
+        <item>21000</item>
+        <item>22000</item>
+        <item>23000</item>
+        <item>24000</item>
+        <item>25000</item>
+        <item>26000</item>
+        <item>27000</item>
+        <item>28000</item>
+        <item>29000</item>
+        <item>30000</item>
+        <item>35000</item>
+        <item>40000</item>
+        <item>45000</item>
+        <item>50000</item>
+        <item>55000</item>
+        <item>60000</item>
+        <item>65000</item>
+        <item>70000</item>
+        <item>75000</item>
+        <item>80000</item>
+        <item>85000</item>
+        <item>90000</item>
+        <item>95000</item>
+        <item>100000</item>
+    </integer-array>
+    <array name="config_autoBrightnessDisplayValuesNits">
+        <item>3.9</item>
+        <item>8.1</item>
+        <item>11.9</item>
+        <item>16.6</item>
+        <item>21.2</item>
+        <item>26.4</item>
+        <item>29.9</item>
+        <item>32.3</item>
+        <item>33.1</item>
+        <item>33.9</item>
+        <item>36</item>
+        <item>38</item>
+        <item>39.6</item>
+        <item>41.5</item>
+        <item>43</item>
+        <item>45</item>
+        <item>46.3</item>
+        <item>49.3</item>
+        <item>51.5</item>
+        <item>54.4</item>
+        <item>58.3</item>
+        <item>59.1</item>
+        <item>62.7</item>
+        <item>64.3</item>
+        <item>66.8</item>
+        <item>69</item>
+        <item>72</item>
+        <item>75.4</item>
+        <item>79.1</item>
+        <item>84.7</item>
+        <item>87.2</item>
+        <item>88.5</item>
+        <item>89.1</item>
+        <item>89.1</item>
+        <item>89.2</item>
+        <item>90.4</item>
+        <item>90.8</item>
+        <item>91.2</item>
+        <item>91.7</item>
+        <item>92.1</item>
+        <item>92.6</item>
+        <item>93.1</item>
+        <item>93.3</item>
+        <item>93.5</item>
+        <item>93.8</item>
+        <item>96.2</item>
+        <item>96.9</item>
+        <item>99.3</item>
+        <item>100</item>
+        <item>101.4</item>
+        <item>102.9</item>
+        <item>104.4</item>
+        <item>106</item>
+        <item>107.5</item>
+        <item>108.1</item>
+        <item>110</item>
+        <item>111.6</item>
+        <item>113</item>
+        <item>114</item>
+        <item>115.6</item>
+        <item>117.1</item>
+        <item>118.6</item>
+        <item>120.1</item>
+        <item>121.6</item>
+        <item>122.6</item>
+        <item>129.1</item>
+        <item>137.8</item>
+        <item>157.1</item>
+        <item>176.3</item>
+        <item>197.8</item>
+        <item>225.7</item>
+        <item>250.1</item>
+        <item>270.8</item>
+        <item>290.4</item>
+        <item>340.4</item>
+        <item>402.9</item>
+        <item>420.7</item>
+        <item>438.4</item>
+        <item>456.1</item>
+        <item>473.8</item>
+        <item>491.5</item>
+        <item>508.2</item>
+        <item>525.9</item>
+        <item>544.6</item>
+        <item>560.3</item>
+        <item>580</item>
+        <item>597.8</item>
+        <item>613.5</item>
+        <item>630.2</item>
+        <item>645.9</item>
+        <item>663.6</item>
+        <item>681.3</item>
+        <item>699</item>
+        <item>713.7</item>
+        <item>734.4</item>
+        <item>752.1</item>
+        <item>769.8</item>
+        <item>785.5</item>
+        <item>796.2</item>
+        <item>812.9</item>
+        <item>838.3</item>
+        <item>870.8</item>
+        <item>879.1</item>
+        <item>909.6</item>
+        <item>922</item>
+        <item>925</item>
+        <item>928</item>
+        <item>931</item>
+        <item>934</item>
+        <item>937</item>
+        <item>938</item>
+        <item>941</item>
+        <item>944</item>
+        <item>947</item>
+        <item>950</item>
+        <item>953</item>
+        <item>956</item>
+        <item>959</item>
+        <item>962</item>
+        <item>965</item>
+        <item>972</item>
+        <item>979</item>
+        <item>988</item>
+        <item>990</item>
+        <item>992</item>
+        <item>994</item>
+        <item>996</item>
+        <item>998</item>
+        <item>1000</item>
+    </array>
+    <bool name="config_automatic_brightness_available">true</bool>
+    <integer-array name="config_udfps_sensor_props">
+        <item>540</item>
+        <item>2163</item>
+        <item>93</item>
+    </integer-array>
+</resources>

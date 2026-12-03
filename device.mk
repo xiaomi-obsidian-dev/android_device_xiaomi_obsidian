@@ -3,6 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Inherit proprietary blobs
+$(call inherit-product, vendor/xiaomi/obsidian/obsidian-vendor.mk)
+
 # A/B
 PRODUCT_PACKAGES += \
     checkpoint_gc \

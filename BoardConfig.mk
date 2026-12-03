@@ -187,3 +187,6 @@ WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 
 # RIL
 ENABLE_VENDOR_RIL_SERVICE := true
+
+# Proprietary blobs
+include vendor/xiaomi/obsidian/BoardConfigVendor.mk

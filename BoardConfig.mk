@@ -197,3 +197,4 @@ include vendor/xiaomi/obsidian/BoardConfigVendor.mk
 
 # SEPolicy
 include device/mediatek/sepolicy_vndr/SEPolicy.mk
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor

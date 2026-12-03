@@ -1,1 +1,4 @@
-
+# Kernel modules
+vendor/bin/init.insmod.sh
+vendor/etc/init.insmod.mt6789.cfg
+vendor/etc/init.insmod.touch.cfg

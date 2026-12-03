@@ -29,7 +29,9 @@ PRODUCT_VIRTUAL_AB_COMPRESSION_METHOD := lz4
 
 # Init
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/rootdir/etc/init.mt6789.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.mt6789.rc
+    $(LOCAL_PATH)/rootdir/etc/init.mt6789.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.mt6789.rc \
+    $(LOCAL_PATH)/rootdir/etc/init.mtkgki.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.mtkgki.rc \
+    $(LOCAL_PATH)/rootdir/etc/init.touch.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.touch.rc
 
 # Kernel
 PRODUCT_COPY_FILES += \

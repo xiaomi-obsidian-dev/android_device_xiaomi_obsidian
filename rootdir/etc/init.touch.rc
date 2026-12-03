@@ -1,0 +1,14 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+service insmod_touch_sh /vendor/bin/init.insmod.sh /vendor/etc/init.insmod.touch.cfg
+    class main
+    user root
+    group root system
+    disabled
+    oneshot
+
+on init
+    start insmod_touch_sh

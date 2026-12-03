@@ -555,3 +555,6 @@ ro.vendor.fps.switch.thermal=true
 persist.log.tag.mtkpower@impl=I
 persist.log.tag.mtkpower_client=I
 persist.system.powerhal.applist_enable=1
+
+# Charging
+persist.vendor.batteryantiaging=2

@@ -92,6 +92,10 @@ BOARD_BOOTCONFIG := \
     kernel.rcutree.enable_rcu_lazy=1 \
     kernel.rcupdate.rcu_cpu_stall_cputime=1
 
+BOARD_CUSTOM_BOOTIMG_MK := $(DEVICE_PATH)/boot_image.mk
+BOARD_COPY_BOOT_IMAGE_TO_TARGET_FILES := true
+BOARD_CUSTOM_BOOTIMG := true
+
 BOARD_MKBOOTIMG_ARGS := --header_version $(BOARD_BOOT_HEADER_VERSION)
 BOARD_MKBOOTIMG_ARGS += --kernel_offset $(BOARD_KERNEL_OFFSET)
 BOARD_MKBOOTIMG_ARGS += --ramdisk_offset $(BOARD_RAMDISK_OFFSET)

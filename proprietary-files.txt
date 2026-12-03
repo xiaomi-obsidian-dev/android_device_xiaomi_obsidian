@@ -1991,3 +1991,7 @@ vendor/bin/fuelgauged
 vendor/etc/init/fuelgauged_init.rc
 vendor/bin/fuelgauged_nvram
 vendor/etc/init/fuelgauged_nvram_init.rc
+
+# Display configuration
+product/etc/displayconfig/display_id_4627039422300187648.xml
+product/etc/displayconfig/thermal_brightness_control.xml

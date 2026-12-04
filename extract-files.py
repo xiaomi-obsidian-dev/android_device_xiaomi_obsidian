@@ -51,47 +51,75 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib/hw/mt6789/mapper.mediatek.so',
         'vendor/lib/libgpud.so',
         'vendor/lib/vendor.mediatek.hardware.pq_aidl-V7-ndk.so',
-        'vendor/lib64/hw/hwcomposer.mtk_common.so',
         'vendor/lib64/hw/mt6789/android.hardware.graphics.allocator-V2-mediatek.so',
         'vendor/lib64/hw/mt6789/mapper.mediatek.so',
         'vendor/lib64/libcodec2_fsr.so',
+        'vendor/lib64/libcodec2_vpp_AIMEMC_plugin.so',
+        'vendor/lib64/libcodec2_vpp_AISR_plugin.so',
         'vendor/lib64/libgpud.so',
         'vendor/lib64/vendor.mediatek.hardware.camera.isphal-V1-ndk.so',
         'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V3-ndk.so',
         'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so',
     ): blob_fixup()
         .replace_needed('android.hardware.graphics.common-V6-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
+    'vendor/lib64/hw/hwcomposer.mtk_common.so': blob_fixup()
+        .replace_needed('android.hardware.graphics.common-V6-ndk.so', 'android.hardware.graphics.common-V7-ndk.so')
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-mtk.so'),
+    'vendor/lib64/hw/mt6789/vendor.mediatek.hardware.pq_aidl-impl.so': blob_fixup()
+        .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so')
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-mtk.so'),
     (
-        'vendor/lib64/hw/mt6789/vendor.mediatek.hardware.pq_aidl-impl.so',
         'vendor/lib64/libmifpext.so',
         'vendor/lib64/mt6789/libcam.utils.sensorprovider.so',
     ): blob_fixup()
         .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so'),
-    'vendor/lib64/libaudio_aidl_conversion_common_ndk-mtk.so': blob_fixup()
+    (
+        'vendor/lib/libaudioutils-mtk.so',
+        'vendor/lib/libmisoundcrossfade.so',
+        'vendor/lib/libnir_neon_driver_ndk.mtk.vndk.so',
+        'vendor/lib/libspeech_enh_lib.so',
+        'vendor/lib/libtinyxml2-mtk.so',
+        'vendor/lib64/hw/sensors.elliptic.so',
+        'vendor/lib64/hw/sensors.mt6789.so',
+        'vendor/lib64/libaudio_aidl_conversion_common_ndk-mtk.so',
+        'vendor/lib64/libaudioutils-mtk.so',
+        'vendor/lib64/libmisoundcrossfade.so',
+        'vendor/lib64/libmnl-mtk.so',
+        'vendor/lib64/libnir_neon_driver_ndk.mtk.vndk.so',
+        'vendor/lib64/libnotifyaudiohal.so',
+        'vendor/lib64/libspeech_enh_lib.so',
+        'vendor/lib64/libtinyxml2-mtk.so',
+        'vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk.so',
+        'vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk-mtk.so',
+    ): blob_fixup()
         .fix_soname(),
     (
         'vendor/bin/hw/android.hardware.audio.service-aidl.mediatek',
-        'vendor/lib64/hw/android.hardware.audio.effect.aidl-impl-mediatek.so',
-        'vendor/lib64/hw/android.hardware.soundtrigger3-impl.so',
+        'vendor/lib64/android.hardware.audio.core-impl-mediatek.so',
         'vendor/lib64/soundfx/libaecsw_mtk.so',
         'vendor/lib64/soundfx/libagc1sw_mtk.so',
         'vendor/lib64/soundfx/libagc2sw_mtk.so',
         'vendor/lib64/soundfx/libnssw_mtk.so',
         'vendor/lib64/soundfx/libpreprocessingaidl_mtk.so',
         'vendor/lib64/soundfx/libspatializeraidl.so',
-        'vendor/lib64/android.hardware.audio.core-impl-mediatek.so',
     ): blob_fixup()
+        .replace_needed('libaudio_aidl_conversion_common_ndk.so', 'libaudio_aidl_conversion_common_ndk-mtk.so')
+        .replace_needed('libaudioutils.so', 'libaudioutils-mtk.so'),
+    'vendor/lib64/hw/android.hardware.audio.effect.aidl-impl-mediatek.so': blob_fixup()
+        .replace_needed('libaudio_aidl_conversion_common_ndk.so', 'libaudio_aidl_conversion_common_ndk-mtk.so')
+        .replace_needed('libaudioutils.so', 'libaudioutils-mtk.so')
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-mtk.so'),
+    'vendor/lib64/hw/android.hardware.soundtrigger3-impl.so': blob_fixup()
         .replace_needed('libaudio_aidl_conversion_common_ndk.so', 'libaudio_aidl_conversion_common_ndk-mtk.so'),
-    'vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk.so': blob_fixup()
-        .fix_soname(),
+    'vendor/lib64/hw/audio.primary.mediatek.so': blob_fixup()
+        .replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk.so')
+        .replace_needed('libaudioutils.so', 'libaudioutils-mtk.so')
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-mtk.so'),
     (
-        'vendor/lib64/hw/audio.primary.mediatek.so',
-        'vendor/lib64/libbluetooth_audio_session_aidl_mtk.so',
         'vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so',
+        'vendor/lib64/libbluetooth_audio_session_aidl_mtk.so',
     ): blob_fixup()
         .replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk.so'),
-    'vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk-mtk.so': blob_fixup()
-        .fix_soname(),
     'vendor/lib64/android.hardware.power-service-mediatek.so': blob_fixup()
         .replace_needed('vendor.mediatek.hardware.mtkpower-V2-ndk.so', 'vendor.mediatek.hardware.mtkpower-V2-ndk-mtk.so'),
     'vendor/etc/init/android.hardware.ir-service.example-mtk.rc': blob_fixup()
@@ -120,14 +148,69 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/bin/mnld': blob_fixup()
         .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so')
         .replace_needed('libmnl.so', 'libmnl-mtk.so'),
-    'vendor/lib64/libmnl-mtk.so': blob_fixup()
-        .fix_soname(),
-    'vendor/lib64/libnotifyaudiohal.so': blob_fixup()
-        .fix_soname(),
-    'vendor/lib64/hw/sensors.elliptic.so': blob_fixup()
-        .fix_soname(),
     'vendor/lib64/libmorpho_video_stabilizer.so': blob_fixup()
         .add_needed('libutils.so'),
+    (
+        'vendor/lib/libdlbpreg.so',
+        'vendor/lib/libmtkspparser.so',
+        'vendor/lib/libspeechparser_vendor.so',
+        'vendor/lib/soundfx/libaecsw_mtk.so',
+        'vendor/lib/soundfx/libagc1sw_mtk.so',
+        'vendor/lib/soundfx/libagc2sw_mtk.so',
+        'vendor/lib/soundfx/libdlbvolaidl.so',
+        'vendor/lib/soundfx/libmisoundfx_aidl.so',
+        'vendor/lib/soundfx/libnssw_mtk.so',
+        'vendor/lib/soundfx/libpreprocessingaidl_mtk.so',
+        'vendor/lib/soundfx/libspatializer.so',
+        'vendor/lib/soundfx/libspatializeraidl.so',
+        'vendor/lib/soundfx/libswdapaidl.so',
+        'vendor/lib/soundfx/libswgamedapaidl.so',
+        'vendor/lib/soundfx/libswspatializeraidl.so',
+        'vendor/lib64/libdlbpreg.so',
+        'vendor/lib64/libmtkspparser.so',
+        'vendor/lib64/libspeechparser_vendor.so',
+        'vendor/lib64/soundfx/libdlbvolaidl.so',
+        'vendor/lib64/soundfx/libmisoundfx_aidl.so',
+        'vendor/lib64/soundfx/libspatializer.so',
+        'vendor/lib64/soundfx/libswdapaidl.so',
+        'vendor/lib64/soundfx/libswgamedapaidl.so',
+        'vendor/lib64/soundfx/libswspatializeraidl.so',
+    ): blob_fixup()
+        .replace_needed('libaudioutils.so', 'libaudioutils-mtk.so'),
+    'vendor/lib/hw/android.hardware.audio.effect.aidl-impl-mediatek.so': blob_fixup()
+        .replace_needed('libaudioutils.so', 'libaudioutils-mtk.so')
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-mtk.so'),
+    (
+        'vendor/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl',
+        'vendor/lib/librt_extamp_intf.so',
+        'vendor/lib64/hw/displayfeature.default.so',
+        'vendor/lib64/lib_power_applist.so',
+        'vendor/lib64/libpowerhal.so',
+        'vendor/lib64/libpqxmlflagparser.so',
+        'vendor/lib64/libpqxmlparser.so',
+        'vendor/lib64/librt_extamp_intf.so',
+        'vendor/lib64/libsilkybrightnesscore.so',
+    ): blob_fixup()
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-mtk.so'),
+    (
+        'vendor/lib/libtflite_mtk.so',
+        'vendor/lib64/libtflite_mtk.so',
+    ): blob_fixup()
+        .clear_symbol_version('AHardwareBuffer_allocate')
+        .clear_symbol_version('AHardwareBuffer_lock')
+        .clear_symbol_version('AHardwareBuffer_release')
+        .clear_symbol_version('AHardwareBuffer_unlock'),
+    (
+        'vendor/lib/mt6789/libneuron_adapter_mgvi.so',
+        'vendor/lib64/mt6789/libneuron_adapter_mgvi.so',
+    ): blob_fixup()
+        .clear_symbol_version('AHardwareBuffer_describe')
+        .clear_symbol_version('AHardwareBuffer_lock')
+        .clear_symbol_version('AHardwareBuffer_unlock'),
+    'vendor/etc/vintf/manifest/vendor.xiaomi.hardware.vibratorfeature.service.xml': blob_fixup()
+        .regex_replace('IVibrator/vibratorfeature', 'IVibrator/default'),
+    'vendor/bin/hw/vendor.xiaomi.hardware.vibratorfeature.service': blob_fixup()
+        .binary_regex_replace(b'/vibratorfeature\x00', b'/default\x00\x00\x00\x00\x00\x00\x00\x00\x00'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(

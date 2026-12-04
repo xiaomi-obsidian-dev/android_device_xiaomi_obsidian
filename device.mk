@@ -295,6 +295,22 @@ PRODUCT_COPY_FILES += \
     $(foreach f,focaltech_ts_fw_tianma.bin goodix_cfg_group_csot.bin goodix_cfg_group_vsn.bin gt9916_ts_fw_csot.bin gt9916_ts_fw_vsn.bin, \
         vendor/xiaomi/obsidian/proprietary/vendor/firmware/$(f):$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/$(f))
 
+# Runtime loaded libraries
+PRODUCT_PACKAGES += \
+    android.hardware.sensors@1.0.vendor \
+    android.hardware.sensors@2.0-ScopedWakelock.vendor \
+    android.hardware.sensors@2.0.vendor \
+    android.hardware.sensors@2.1.vendor \
+    android.system.wifi.keystore@1.0.vendor \
+    libbinder.vendor \
+    libmtkperf_client_vendor \
+    libpower.vendor \
+    libpowerhalwrap_vendor \
+    libssl.vendor \
+    vendor.mediatek.hardware.mtkpower@1.0.vendor \
+    vendor.mediatek.hardware.mtkpower@1.1.vendor \
+    vendor.mediatek.hardware.mtkpower@1.2.vendor
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \

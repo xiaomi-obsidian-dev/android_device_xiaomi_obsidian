@@ -502,6 +502,7 @@ telephony.active_modems.max_count=2
 # Sensors
 ro.vendor.init.sensor.rc=init.sensor_2_0.rc
 vendor.aovstream.scp_pwr_sensor=0
+ro.vendor.sensors.xiaomi.udfps=true
 
 # NFC
 persist.vendor.tms.nfc.log=55

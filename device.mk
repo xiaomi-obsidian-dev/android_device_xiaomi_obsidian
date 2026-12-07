@@ -259,6 +259,10 @@ PRODUCT_PACKAGES += \
     SystemUIResObsidian \
     WifiResObsidian
 
+# Parts
+PRODUCT_PACKAGES += \
+    ObsidianParts
+
 # USB
 PRODUCT_PACKAGES += \
     android.hardware.usb-service.mediatek \

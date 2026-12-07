@@ -211,6 +211,8 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('IVibrator/vibratorfeature', 'IVibrator/default'),
     'vendor/bin/hw/vendor.xiaomi.hardware.vibratorfeature.service': blob_fixup()
         .binary_regex_replace(b'/vibratorfeature\x00', b'/default\x00\x00\x00\x00\x00\x00\x00\x00\x00'),
+    'vendor/etc/sensors/hals.conf': blob_fixup()
+        .add_line_if_missing('sensors.xiaomi.v2.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(

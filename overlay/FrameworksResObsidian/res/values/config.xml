@@ -300,4 +300,8 @@
     <string name="config_dozeUdfpsLongPressSensorType" translatable="false">org.lineageos.sensor.udfps</string>
     <bool name="config_screen_off_udfps_enabled">true</bool>
     <bool name="config_screen_off_udfps_default_on">true</bool>
+
+    <!-- Double tap gestures -->
+    <bool name="config_supportDoubleTapWake">true</bool>
+    <bool name="config_supportDoubleTapSleep">true</bool>
 </resources>

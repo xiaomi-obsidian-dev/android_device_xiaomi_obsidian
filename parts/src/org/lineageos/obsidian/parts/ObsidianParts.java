@@ -6,12 +6,16 @@
 package org.lineageos.obsidian.parts;
 
 import android.app.Application;
+import android.database.ContentObserver;
 import android.hardware.biometrics.BiometricStateListener;
 import android.hardware.fingerprint.FingerprintManager;
+import android.os.Handler;
 import android.os.IBinder;
+import android.os.Looper;
 import android.os.Parcel;
 import android.os.RemoteException;
 import android.os.ServiceManager;
+import android.provider.Settings;
 import android.util.Log;
 
 /** Drives the Xiaomi vendor services the way MIUI does. */
@@ -25,6 +29,11 @@ public class ObsidianParts extends Application {
     private static final int SCAN_AUTH = 1;
     private static final int SCAN_IDLE = 2;
     private static final int SCAN_ENROLL = 3;
+
+    private static final String TOUCH = "vendor.xiaomi.hw.touchfeature.ITouchFeature";
+    private static final int TOUCH_SET_MODE_VALUE = 9;
+    private static final int TOUCH_ID = 0;
+    private static final int TOUCH_MODE_DOUBLE_TAP = 14;
 
     private final BiometricStateListener mListener = new BiometricStateListener() {
         @Override
@@ -50,6 +59,22 @@ public class ObsidianParts extends Application {
         if (manager != null) {
             manager.registerBiometricStateListener(mListener);
         }
+
+        getContentResolver().registerContentObserver(
+                Settings.Secure.getUriFor(Settings.Secure.DOUBLE_TAP_TO_WAKE), false,
+                new ContentObserver(new Handler(Looper.getMainLooper())) {
+                    @Override
+                    public void onChange(boolean selfChange) {
+                        updateDoubleTapToWake();
+                    }
+                });
+        updateDoubleTapToWake();
+    }
+
+    private void updateDoubleTapToWake() {
+        int enabled = Settings.Secure.getInt(
+                getContentResolver(), Settings.Secure.DOUBLE_TAP_TO_WAKE, 0);
+        transact(TOUCH, TOUCH_SET_MODE_VALUE, TOUCH_ID, TOUCH_MODE_DOUBLE_TAP, enabled);
     }
 
     private void extCmd(int command, int value) {

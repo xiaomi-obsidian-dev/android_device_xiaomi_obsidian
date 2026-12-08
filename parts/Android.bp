@@ -8,6 +8,7 @@ android_app {
     srcs: ["src/**/*.java"],
     certificate: "platform",
     platform_apis: true,
+    static_libs: ["org.lineageos.platform.internal"],
     system_ext_specific: true,
     optimize: {
         enabled: false,

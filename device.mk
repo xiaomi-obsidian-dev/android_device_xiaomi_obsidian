@@ -63,6 +63,11 @@ PRODUCT_PACKAGES += \
     android.hardware.health-service.mediatek \
     android.hardware.health-service.mediatek-recovery
 
+# Charging speed
+PRODUCT_PACKAGES += \
+    charge_speed \
+    vendor.lineage.health-service.default
+
 # Keymint
 PRODUCT_PACKAGES += \
     android.hardware.hardware_keystore_V4.xml

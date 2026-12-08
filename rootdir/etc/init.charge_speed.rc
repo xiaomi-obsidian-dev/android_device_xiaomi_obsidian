@@ -1,0 +1,9 @@
+on post-fs-data
+    write /data/vendor/charge_speed 9
+    chown system system /data/vendor/charge_speed
+    chmod 0660 /data/vendor/charge_speed
+
+service vendor.charge_speed /vendor/bin/charge_speed
+    class late_start
+    user root
+    group root system

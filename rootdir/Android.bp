@@ -1,0 +1,11 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+sh_binary {
+    name: "charge_speed",
+    src: "bin/charge_speed.sh",
+    init_rc: ["etc/init.charge_speed.rc"],
+    vendor: true,
+}

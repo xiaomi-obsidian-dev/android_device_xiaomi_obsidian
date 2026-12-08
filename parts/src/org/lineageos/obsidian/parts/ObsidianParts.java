@@ -18,6 +18,10 @@ import android.os.ServiceManager;
 import android.provider.Settings;
 import android.util.Log;
 
+import lineageos.providers.LineageSettings;
+
+import vendor.lineage.health.FastChargeMode;
+
 /** Drives the Xiaomi vendor services the way MIUI does. */
 public class ObsidianParts extends Application {
     private static final String TAG = "ObsidianParts";
@@ -69,6 +73,17 @@ public class ObsidianParts extends Application {
                     }
                 });
         updateDoubleTapToWake();
+
+        setDefaultChargingSpeed();
+    }
+
+    // Lineage defaults to the fastest mode, which runs this phone hot
+    private void setDefaultChargingSpeed() {
+        if (LineageSettings.System.getString(
+                getContentResolver(), LineageSettings.System.FAST_CHARGE_MODE) == null) {
+            LineageSettings.System.putInt(getContentResolver(),
+                    LineageSettings.System.FAST_CHARGE_MODE, FastChargeMode.FAST_CHARGE);
+        }
     }
 
     private void updateDoubleTapToWake() {

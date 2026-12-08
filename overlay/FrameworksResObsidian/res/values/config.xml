@@ -308,4 +308,8 @@
     <!-- Always on display -->
     <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
     <integer name="config_screenBrightnessDoze">5</integer>
+
+    <!-- Refresh rate -->
+    <integer name="config_defaultPeakRefreshRate">60</integer>
+    <integer name="config_defaultRefreshRate">0</integer>
 </resources>

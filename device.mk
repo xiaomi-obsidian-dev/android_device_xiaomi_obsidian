@@ -261,6 +261,7 @@ $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 
 PRODUCT_PACKAGES += \
     FrameworksResObsidian \
+    SettingsResObsidian \
     SystemUIResObsidian \
     WifiResObsidian
 

@@ -122,6 +122,17 @@ BOARD_KERNEL_SEPARATED_DTBO := true
 AB_OTA_PARTITIONS += \
     dtbo
 
+# Lineage Health
+$(call soong_config_set_bool,lineage_health,charging_control_supports_bypass,false)
+$(call soong_config_set_bool,lineage_health,charging_control_supports_toggle,true)
+$(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class/power_supply/battery/input_suspend)
+$(call soong_config_set,lineage_health,charging_control_charging_enabled,0)
+$(call soong_config_set,lineage_health,charging_control_charging_disabled,1)
+$(call soong_config_set,lineage_health,fast_charge_node,/data/vendor/charge_speed)
+$(call soong_config_set,lineage_health,fast_charge_value_none,13)
+$(call soong_config_set,lineage_health,fast_charge_value_fast_charge,9)
+$(call soong_config_set,lineage_health,fast_charge_value_super_fast_charge,0)
+
 # Kernel modules
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES := \
     $(wildcard $(KERNEL_PATH)/modules/vendor_ramdisk/*.ko) \

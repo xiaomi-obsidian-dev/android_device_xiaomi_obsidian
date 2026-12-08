@@ -9,6 +9,8 @@
     <!-- The fingerprint service lists users while registering the listener -->
     <uses-permission android:name="android.permission.MANAGE_USERS" />
     <uses-permission android:name="android.permission.USE_BIOMETRIC_INTERNAL" />
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="lineageos.permission.WRITE_SETTINGS" />
 
     <application
         android:name=".ObsidianParts"

@@ -1,0 +1,15 @@
+type charge_speed, domain;
+type charge_speed_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(charge_speed)
+
+type charge_speed_data_file, file_type, data_file_type;
+
+allow charge_speed vendor_toolbox_exec:file rx_file_perms;
+allow charge_speed vendor_data_file:dir search;
+allow charge_speed charge_speed_data_file:file r_file_perms;
+allow charge_speed sysfs_batteryinfo:dir search;
+allow charge_speed sysfs_batteryinfo:file rw_file_perms;
+
+# Charging control in Settings
+allow hal_lineage_health_default charge_speed_data_file:file rw_file_perms;

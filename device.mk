@@ -260,6 +260,7 @@ TARGET_BOARD_PLATFORM := mt6789
 $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 
 PRODUCT_PACKAGES += \
+    CarrierConfigResObsidian \
     FrameworksResObsidian \
     SettingsResObsidian \
     SystemUIResObsidian \

@@ -145,6 +145,12 @@ vendor/firmware/goodix_cfg_group_vsn.bin
 vendor/firmware/gt9916_ts_fw_csot.bin
 vendor/firmware/gt9916_ts_fw_vsn.bin
 
+# Dolby
+vendor/bin/hw/vendor.dolby.dms.service
+vendor/etc/init/dms-service.rc
+vendor/etc/vintf/manifest/dms-service.xml
+vendor/lib64/libdlbdsservice.so
+
 # Audio
 vendor/bin/hw/android.hardware.audio.service-aidl.mediatek
 vendor/etc/init/android.hardware.audio.service-aidl.mediatek.rc

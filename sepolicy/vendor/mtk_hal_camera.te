@@ -1,0 +1,6 @@
+r_dir_file(mtk_hal_camera, sysfs_batteryinfo)
+r_dir_file(mtk_hal_camera, sysfs_therm)
+allow mtk_hal_camera persist_data_file:dir search;
+allow mtk_hal_camera persist_data_file:file r_file_perms;
+
+set_prop(mtk_hal_camera, vendor_xiaomi_camera_prop)

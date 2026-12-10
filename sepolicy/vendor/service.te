@@ -1,3 +1,5 @@
 type vendor_hal_touchfeature_service, hal_service_type, service_manager_type;
 
 type vendor_hal_fingerprint_xiaomi_service, hal_service_type, service_manager_type;
+
+type vendor_hal_citsensor_service, hal_service_type, service_manager_type;

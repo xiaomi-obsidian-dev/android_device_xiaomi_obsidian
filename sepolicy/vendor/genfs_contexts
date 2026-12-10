@@ -9,3 +9,4 @@ genfscon sysfs /devices/platform/hq_chg_manager/wakeup                          
 genfscon sysfs /devices/virtual/touch/touch_dev                                 u:object_r:vendor_sysfs_touch:s0
 genfscon proc /tp_lockdown_info                                                u:object_r:vendor_proc_tp_lockdown:s0
 genfscon sysfs /devices/virtual/mi_display                                      u:object_r:vendor_sysfs_displayfeature:s0
+genfscon sysfs /firmware/devicetree/base/chosen/lcm_panel_id                    u:object_r:vendor_sysfs_displayfeature:s0

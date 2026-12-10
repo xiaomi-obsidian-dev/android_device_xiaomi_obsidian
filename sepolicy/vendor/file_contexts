@@ -18,3 +18,4 @@
 /dev/mi_display/disp_feature                                                     u:object_r:vendor_displayfeature_device:s0
 /dev/xiaomi-fp                                                                   u:object_r:vendor_fingerprint_device:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint-service\.odm u:object_r:hal_fingerprint_default_exec:s0
+/dev/elliptic[0-9]                                                               u:object_r:sensors_device:s0

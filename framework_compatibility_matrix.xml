@@ -5,6 +5,14 @@
 -->
 <compatibility-matrix version="1.0" type="framework">
     <hal format="aidl" optional="true">
+        <name>vendor.dolby.dms</name>
+        <version>1</version>
+        <interface>
+            <name>IDms</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="aidl" optional="true">
         <name>vendor.tms.tmsnfc_aidl</name>
         <version>1</version>
         <interface>

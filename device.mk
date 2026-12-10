@@ -204,6 +204,10 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.telephony.gsm.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.gsm.xml \
     frameworks/native/data/etc/android.hardware.telephony.ims.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.ims.xml
 
+# Dolby
+PRODUCT_PACKAGES += \
+    LunarisDolby
+
 # IMS
 $(call inherit-product, hardware/mediatek/frameworks/mediatek-frameworks.mk)
 

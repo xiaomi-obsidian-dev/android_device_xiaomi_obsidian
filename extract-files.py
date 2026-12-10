@@ -45,6 +45,8 @@ blob_fixups: blob_fixups_user_type = {
     # Stock's lowest point reaches the panel as 1/4095 here, which is black
     'product/etc/displayconfig/display_id_4627039422300187648.xml': blob_fixup()
         .regex_replace('<value>0.001709819</value>', '<value>0.0039</value>'),
+    'system_ext/lib64/libsink.so': blob_fixup()
+        .add_needed('libaudioclient_shim.so'),
     'vendor/lib64/mt6789/libmtkcam_hal_aidl_common.so': blob_fixup()
         .remove_needed('android.hardware.camera.common-V2-ndk.so'),
     'vendor/lib64/mt6789/libmtkcam_grallocutils.so': blob_fixup()

@@ -22,3 +22,5 @@
 /(vendor|system/vendor)/bin/mt6789/v3avpud-64b\.mt6789                           u:object_r:vpud_native_exec:s0
 /dev/socket/audio_hw_socket                                                      u:object_r:vendor_audio_hw_socket:s0
 /dev/socket/bip_socket                                                           u:object_r:bip_socket:s0
+/(vendor|system/vendor)/bin/hw/vendor\.dolby\.dms\.service    u:object_r:hal_dms_default_exec:s0
+/data/vendor/dolby(/.*)?    u:object_r:vendor_dolby_data_file:s0

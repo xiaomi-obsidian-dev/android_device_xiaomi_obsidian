@@ -1,0 +1,17 @@
+add_service(hal_fingerprint_default, vendor_hal_fingerprint_xiaomi_service)
+
+allow hal_fingerprint_default vendor_fingerprint_device:chr_file rw_file_perms;
+allow hal_fingerprint_default vendor_displayfeature_device:chr_file rw_file_perms;
+allow hal_fingerprint_default input_device:dir r_dir_perms;
+allow hal_fingerprint_default input_device:chr_file rw_file_perms;
+
+allow hal_fingerprint_default vendor_hal_touchfeature_service:service_manager find;
+binder_call(hal_fingerprint_default, hal_touchfeature_xiaomi_default)
+
+set_prop(hal_fingerprint_default, vendor_xiaomi_fingerprint_prop)
+r_dir_file(hal_fingerprint_default, vendor_sysfs_displayfeature)
+r_dir_file(hal_fingerprint_default, vendor_sysfs_touch)
+
+allow hal_fingerprint_default mnt_vendor_file:dir { read write getattr open search };
+allow hal_fingerprint_default persist_data_file:dir { read write getattr open add_name remove_name search rmdir };
+allow hal_fingerprint_default persist_data_file:file { read write create getattr setattr unlink open };

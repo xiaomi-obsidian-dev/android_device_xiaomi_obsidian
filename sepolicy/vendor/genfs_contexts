@@ -8,3 +8,4 @@ genfscon sysfs /devices/platform/hq_chg_manager/power_supply                    
 genfscon sysfs /devices/platform/hq_chg_manager/wakeup                          u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/virtual/touch/touch_dev                                 u:object_r:vendor_sysfs_touch:s0
 genfscon proc /tp_lockdown_info                                                u:object_r:vendor_proc_tp_lockdown:s0
+genfscon sysfs /devices/virtual/mi_display                                      u:object_r:vendor_sysfs_displayfeature:s0

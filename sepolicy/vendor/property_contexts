@@ -1,2 +1,4 @@
+persist.vendor.sys.fp.                                                           u:object_r:vendor_xiaomi_fingerprint_prop:s0
 vendor.sys.thermal.                                                              u:object_r:vendor_xiaomi_thermal_prop:s0
 vendor.panel.                                                                    u:object_r:vendor_xiaomi_panel_prop:s0
+vendor.anc.                                                                      u:object_r:vendor_xiaomi_fingerprint_prop:s0

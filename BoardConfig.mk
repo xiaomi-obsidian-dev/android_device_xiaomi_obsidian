@@ -122,6 +122,9 @@ BOARD_KERNEL_SEPARATED_DTBO := true
 AB_OTA_PARTITIONS += \
     dtbo
 
+# Perf
+$(call soong_config_set_bool,libmtkperf_client,stock_perfctl,true)
+
 # Lineage Health
 $(call soong_config_set_bool,lineage_health,charging_control_supports_bypass,false)
 $(call soong_config_set_bool,lineage_health,charging_control_supports_toggle,false)

@@ -1,0 +1,5 @@
+allow mtk_hal_power sysfs_therm:file w_file_perms;
+allow mtk_hal_power gpu_device:dir search;
+allow mtk_hal_power dri_device:chr_file rw_file_perms;
+
+set_prop(mtk_hal_power, vendor_xiaomi_boost_prop)

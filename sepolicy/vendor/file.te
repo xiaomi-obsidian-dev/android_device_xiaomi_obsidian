@@ -2,3 +2,6 @@ type vendor_sysfs_touch, fs_type, sysfs_type;
 type vendor_proc_tp_lockdown, fs_type, proc_type;
 
 type vendor_sysfs_displayfeature, fs_type, sysfs_type;
+
+type vendor_audio_hw_socket, file_type;
+type vendor_proc_tmsdev, fs_type, proc_type;

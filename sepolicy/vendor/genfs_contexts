@@ -1,3 +1,9 @@
+genfscon sysfs /devices/platform/soc/11010000.spi1/spi_master/spi1/spi1.0/wakeup                      u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/11013000.spi3/spi_master/spi3/spi3.0/wakeup                      u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/11015000.i2c/i2c-3/3-0028/wakeup                                 u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/11017000.i2c/i2c-5/5-0061/wakeup                                 u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/11017000.i2c/i2c-5/5-0062/wakeup                                 u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/11017000.i2c/i2c-5/5-0062/tcpc/type_c_port0/wakeup               u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/11f00000.i2c/i2c-7/7-006a/power_supply                           u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/hq_chg_manager/power_supply/battery/wakeup                           u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/hq_chg_manager/power_supply/charger/wakeup                           u:object_r:sysfs_wakeup:s0
@@ -10,3 +16,4 @@ genfscon sysfs /devices/virtual/touch/touch_dev                                 
 genfscon proc /tp_lockdown_info                                                u:object_r:vendor_proc_tp_lockdown:s0
 genfscon sysfs /devices/virtual/mi_display                                      u:object_r:vendor_sysfs_displayfeature:s0
 genfscon sysfs /firmware/devicetree/base/chosen/lcm_panel_id                    u:object_r:vendor_sysfs_displayfeature:s0
+genfscon proc /tmsdev                                                          u:object_r:vendor_proc_tmsdev:s0

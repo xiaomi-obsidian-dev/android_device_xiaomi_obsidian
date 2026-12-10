@@ -19,3 +19,6 @@
 /dev/xiaomi-fp                                                                   u:object_r:vendor_fingerprint_device:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint-service\.odm u:object_r:hal_fingerprint_default_exec:s0
 /dev/elliptic[0-9]                                                               u:object_r:sensors_device:s0
+/(vendor|system/vendor)/bin/mt6789/v3avpud-64b\.mt6789                           u:object_r:vpud_native_exec:s0
+/dev/socket/audio_hw_socket                                                      u:object_r:vendor_audio_hw_socket:s0
+/dev/socket/bip_socket                                                           u:object_r:bip_socket:s0

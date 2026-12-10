@@ -1,5 +1,11 @@
+persist.vendor.camera.                                                           u:object_r:vendor_xiaomi_camera_prop:s0
 persist.vendor.sys.fp.                                                           u:object_r:vendor_xiaomi_fingerprint_prop:s0
 vendor.sys.thermal.                                                              u:object_r:vendor_xiaomi_thermal_prop:s0
 vendor.panel.                                                                    u:object_r:vendor_xiaomi_panel_prop:s0
 vendor.anc.                                                                      u:object_r:vendor_xiaomi_fingerprint_prop:s0
 persist.vendor.sensors.used.                                                     u:object_r:vendor_xiaomi_sensors_prop:s0
+vendor.camera.sensor.                                                            u:object_r:vendor_xiaomi_camera_prop:s0
+vendor.boostfwk.rescue.                                                          u:object_r:vendor_xiaomi_boost_prop:s0
+vendor.boostfwk.frame.decision                                                   u:object_r:vendor_xiaomi_boost_prop:s0
+vendor.boostfwk.sbb.                                                             u:object_r:vendor_xiaomi_boost_prop:s0
+vendor.boostfwk.scroll.duration.                                                 u:object_r:vendor_xiaomi_boost_prop:s0

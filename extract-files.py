@@ -42,6 +42,9 @@ lib_fixups: lib_fixups_user_type = {
 blob_fixups: blob_fixups_user_type = {
     'system_ext/priv-app/ImsService/ImsService.apk': blob_fixup()
         .apktool_patch('ims-patches'),
+    # Stock's lowest point reaches the panel as 1/4095 here, which is black
+    'product/etc/displayconfig/display_id_4627039422300187648.xml': blob_fixup()
+        .regex_replace('<value>0.001709819</value>', '<value>0.0039</value>'),
     'vendor/lib64/mt6789/libmtkcam_hal_aidl_common.so': blob_fixup()
         .remove_needed('android.hardware.camera.common-V2-ndk.so'),
     'vendor/lib64/mt6789/libmtkcam_grallocutils.so': blob_fixup()

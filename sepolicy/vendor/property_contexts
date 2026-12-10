@@ -1,1 +1,2 @@
 vendor.sys.thermal.                                                              u:object_r:vendor_xiaomi_thermal_prop:s0
+vendor.panel.                                                                    u:object_r:vendor_xiaomi_panel_prop:s0

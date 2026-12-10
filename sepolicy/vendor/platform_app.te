@@ -1,0 +1,3 @@
+# ObsidianParts
+allow platform_app vendor_hal_touchfeature_service:service_manager find;
+binder_call(platform_app, hal_touchfeature_xiaomi_default)

@@ -14,3 +14,4 @@
 /(vendor|system/vendor)/bin/hw/android\.hardware\.ir-service\.example-mtk        u:object_r:hal_ir_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.thermal-service\.mediatek-mtk  u:object_r:hal_thermal_default_exec:s0
 /data/vendor/charge_speed                                                        u:object_r:charge_speed_data_file:s0
+/dev/xiaomi-touch                                                                u:object_r:vendor_touchfeature_device:s0

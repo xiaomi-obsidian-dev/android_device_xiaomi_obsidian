@@ -1,0 +1,2 @@
+allow hal_nfc_default vendor_proc_tmsdev:file r_file_perms;
+allow hal_nfc_default vendor_proc_tmsdev:dir search;

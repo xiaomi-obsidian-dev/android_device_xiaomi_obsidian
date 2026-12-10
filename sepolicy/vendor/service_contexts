@@ -3,3 +3,4 @@ vendor.xiaomi.hardware.fingerprintextension.IXiaomiFingerprint/default          
 vendor.xiaomi.hardware.fx.tunnel.IMiFxTunnel/default                             u:object_r:vendor_hal_fingerprint_xiaomi_service:s0
 vendor.xiaomi.sensor.citsensorservice.ICitSensorService/default                  u:object_r:vendor_hal_citsensor_service:s0
 vendor.xiaomi.hardware.micharge.IMiCharge/default                                u:object_r:vendor_hal_micharge_service:s0
+vendor.dolby.dms.IDms/default                                u:object_r:vendor_hal_dms_service:s0

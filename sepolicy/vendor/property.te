@@ -3,3 +3,5 @@ vendor_internal_prop(vendor_xiaomi_thermal_prop)
 vendor_internal_prop(vendor_xiaomi_panel_prop)
 
 vendor_internal_prop(vendor_xiaomi_fingerprint_prop)
+
+vendor_internal_prop(vendor_xiaomi_sensors_prop)

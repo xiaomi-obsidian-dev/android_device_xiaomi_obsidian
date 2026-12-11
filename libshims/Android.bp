@@ -1,0 +1,17 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libshim_mialgo",
+    srcs: ["shim_mialgo.cpp"],
+    header_libs: [
+        "libcutils_headers",
+        "libnativebase_headers",
+        "libsystem_headers",
+    ],
+    shared_libs: ["libnativewindow"],
+    compile_multilib: "64",
+    vendor: true,
+}

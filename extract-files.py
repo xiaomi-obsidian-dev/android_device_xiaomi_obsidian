@@ -125,7 +125,9 @@ blob_fixups: blob_fixups_user_type = {
         .sig_replace('F6 03 03 2A 68 17 40 F9 F4 03 02 AA F5 03 01 2A',
                      'F6 03 03 2A 68 17 40 F9 F4 03 02 AA AC 17 0A 14')
         .sig_replace('20 02 1F D6' + ' 00' * 24,
-                     '20 02 1F D6 F5 03 01 2A 81 00 00 35 DF 0A 00 71 41 00 00 54 D5 00 80 52 50 E8 F5 17'),
+                     '20 02 1F D6 F5 03 01 2A 81 00 00 35 DF 0A 00 71 41 00 00 54 D5 00 80 52 50 E8 F5 17')
+        .sig_replace('69 46 45 B9 08 00 40 F9 49 01 00 34 08 59 40 F9',
+                     '69 46 45 B9 08 00 40 F9 49 01 00 34 08 0D 40 F9'),
     (
         'vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so',
         'vendor/lib64/libbluetooth_audio_session_aidl_mtk.so',

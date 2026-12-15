@@ -1,0 +1,6 @@
+ro.product.odm.cert=24116RACCG
+ro.product.odm.marketname=Redmi Note 14 Pro
+ro.product.marketname=Redmi Note 14 Pro
+ro.product.model_for_attestation=24116RACCG
+ro.product.brand_for_attestation=Redmi
+ro.product.device_for_attestation=obsidian

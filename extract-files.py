@@ -214,6 +214,8 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('AHardwareBuffer_unlock'),
     'vendor/lib64/libmialgoengine.so': blob_fixup()
         .add_needed('libshim_mialgo.so'),
+    'vendor/lib64/libudf.so': blob_fixup()
+        .add_needed('libshim_udf.so'),
     'vendor/etc/vintf/manifest/vendor.xiaomi.hardware.vibratorfeature.service.xml': blob_fixup()
         .regex_replace('IVibrator/vibratorfeature', 'IVibrator/default'),
     'vendor/bin/hw/vendor.xiaomi.hardware.vibratorfeature.service': blob_fixup()

@@ -47,6 +47,9 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('<value>0.001709819</value>', '<value>0.0039</value>'),
     'system_ext/lib64/libsink.so': blob_fixup()
         .add_needed('libaudioclient_shim.so'),
+    'system_ext/lib64/libmtk_vt_service.so': blob_fixup()
+        .add_needed('libshim_vtservice.so')
+        .binary_regex_replace(b'\x00\x8e\x80\x52', b'\x00\xc0\x80\x52'),
     'vendor/lib64/mt6789/libmtkcam_hal_aidl_common.so': blob_fixup()
         .remove_needed('android.hardware.camera.common-V2-ndk.so'),
     'vendor/lib64/mt6789/libmtkcam_grallocutils.so': blob_fixup()

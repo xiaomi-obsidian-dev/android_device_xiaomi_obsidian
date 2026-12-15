@@ -23,3 +23,14 @@ cc_library_shared {
     compile_multilib: "64",
     vendor: true,
 }
+
+cc_library_shared {
+    name: "libshim_vtservice",
+    srcs: ["shim_vtservice.cpp"],
+    shared_libs: [
+        "libgui",
+        "libutils",
+    ],
+    compile_multilib: "64",
+    system_ext_specific: true,
+}

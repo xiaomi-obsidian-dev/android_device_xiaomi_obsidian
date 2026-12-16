@@ -74,6 +74,16 @@ public class ObsidianParts extends Application {
                 });
         updateDoubleTapToWake();
 
+        getContentResolver().registerContentObserver(
+                Settings.System.getUriFor(Settings.System.PEAK_REFRESH_RATE), false,
+                new ContentObserver(new Handler(Looper.getMainLooper())) {
+                    @Override
+                    public void onChange(boolean selfChange) {
+                        updateRefreshRate();
+                    }
+                });
+        updateRefreshRate();
+
         setDefaultChargingSpeed();
     }
 
@@ -84,6 +94,16 @@ public class ObsidianParts extends Application {
             LineageSettings.System.putInt(getContentResolver(),
                     LineageSettings.System.FAST_CHARGE_MODE, FastChargeMode.FAST_CHARGE);
         }
+    }
+
+    // Minimum equals peak so the panel never switches modes, switching flickers.
+    private void updateRefreshRate() {
+        float peak = Settings.System.getFloat(getContentResolver(),
+                Settings.System.PEAK_REFRESH_RATE,
+                getResources().getInteger(
+                        com.android.internal.R.integer.config_defaultPeakRefreshRate));
+        Settings.System.putFloat(
+                getContentResolver(), Settings.System.MIN_REFRESH_RATE, Math.max(peak, 60f));
     }
 
     private void updateDoubleTapToWake() {

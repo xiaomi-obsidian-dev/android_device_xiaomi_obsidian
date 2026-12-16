@@ -7,6 +7,8 @@ android_app {
     name: "ObsidianParts",
     srcs: ["src/**/*.java"],
     certificate: "platform",
+    privileged: true,
+    privapp_allowlist: "org.lineageos.obsidian.parts.xml",
     platform_apis: true,
     static_libs: ["org.lineageos.platform.internal"],
     system_ext_specific: true,

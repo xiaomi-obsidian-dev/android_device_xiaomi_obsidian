@@ -321,4 +321,10 @@
 
     <!-- Display color transform -->
     <bool name="config_setColorTransformAccelerated">true</bool>
+
+    <!-- IMS -->
+    <bool name="config_device_volte_available">true</bool>
+    <bool name="config_device_vt_available">true</bool>
+    <bool name="config_allow_ussd_over_ims">true</bool>
+    <bool name="config_sms_ask_every_time_support">true</bool>
 </resources>

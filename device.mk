@@ -283,6 +283,7 @@ PRODUCT_PACKAGES += \
     FrameworksResObsidian \
     SettingsResObsidian \
     SystemUIResObsidian \
+    TetheringResObsidian \
     WifiResObsidian
 
 # Parts

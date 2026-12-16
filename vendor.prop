@@ -193,7 +193,6 @@ persist.vendor.tracking.dfs=true
 persist.vendor.xfrm_support=1
 ro.config.vc_call_vol_steps=11
 ro.crypto.volume.filenames_mode=aes-256-cts
-ro.frp.pst=/dev/block/by-name/frp
 ro.hardware.consumerir=common
 ro.hardware.wlan.dbs=0
 ro.incremental.enable=yes

@@ -318,4 +318,7 @@
 
     <!-- Headset jack -->
     <bool name="config_useDevInputEventForAudioJack">true</bool>
+
+    <!-- Display color transform -->
+    <bool name="config_setColorTransformAccelerated">true</bool>
 </resources>

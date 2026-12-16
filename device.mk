@@ -74,8 +74,7 @@ PRODUCT_PACKAGES += \
 
 # Charging speed
 PRODUCT_PACKAGES += \
-    charge_speed \
-    vendor.lineage.health-service.default
+    charge_speed
 
 # Keymint
 PRODUCT_PACKAGES += \

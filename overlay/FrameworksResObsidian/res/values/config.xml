@@ -312,4 +312,7 @@
     <!-- Refresh rate -->
     <integer name="config_defaultPeakRefreshRate">60</integer>
     <integer name="config_defaultRefreshRate">0</integer>
+
+    <!-- SIM hotswap -->
+    <bool name="config_hotswapCapable">true</bool>
 </resources>

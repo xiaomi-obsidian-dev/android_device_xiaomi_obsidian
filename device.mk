@@ -316,6 +316,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/etc/init.modem.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.modem.rc \
     $(LOCAL_PATH)/rootdir/etc/init.mt6789.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.mt6789.rc \
     $(LOCAL_PATH)/rootdir/etc/init.mtkgki.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.mtkgki.rc \
+    $(LOCAL_PATH)/rootdir/etc/init.rndis.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.rndis.rc \
     $(LOCAL_PATH)/rootdir/etc/init.sensor_2_0.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.sensor_2_0.rc \
     $(LOCAL_PATH)/rootdir/etc/init.touch.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.touch.rc
 

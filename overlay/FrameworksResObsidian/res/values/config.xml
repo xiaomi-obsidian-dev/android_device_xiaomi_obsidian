@@ -315,4 +315,7 @@
 
     <!-- SIM hotswap -->
     <bool name="config_hotswapCapable">true</bool>
+
+    <!-- Headset jack -->
+    <bool name="config_useDevInputEventForAudioJack">true</bool>
 </resources>

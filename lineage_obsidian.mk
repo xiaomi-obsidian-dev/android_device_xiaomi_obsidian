@@ -13,6 +13,8 @@ $(call inherit-product, device/xiaomi/obsidian/device.mk)
 # MiuiCamera
 $(call inherit-product-if-exists, device/xiaomi/obsidian-miuicamera/device.mk)
 
+TARGET_CUSTOM_UDFPS := true
+
 # Inherit some common LineageOS stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 

@@ -176,6 +176,7 @@ ro.lmk.thrashing_limit=30
 ro.lmk.thrashing_limit_decay=50
 
 # Miscellaneous
+ro.virtual_ab.compression.threads=true
 apexd.config.dm_create.timeout=5000
 avf.remote_attestation.enabled=0
 debug.mtk_tflite.target_nnapi=29
@@ -327,6 +328,8 @@ ro.vendor.mtk_audio_tuning_tool_ver=V1
 ro.vendor.mtk_hifiaudio_support=1
 
 # Media
+drm.service.enabled=true
+ro.netflix.bsp_rev=MTK6789-35965-1
 debug.mediatek.appgamepq_compress=1
 debug.mediatek.disp_decompress=1
 debug.stagefright.c2inputsurface=-1

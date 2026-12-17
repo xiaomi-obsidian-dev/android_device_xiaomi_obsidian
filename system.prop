@@ -35,3 +35,5 @@ vendor.debug.sf.dynamic_duration.sf.late.90=13100000
 vendor.debug.sf.dynamic_duration.sf.late=14600000
 vendor.debug.sf.dynamic_duration.switch=1
 persist.audio.button_jack.switch=0
+media.stagefright.thumbnail.prefer_hw_codecs=true
+ro.audio.usb.period_us=16000

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="lunaris_device_message">Redmi Note 14 Pro 4G</string>
+    <string name="lunaris_processor_code_message">MediaTek Helio G100-Ultra</string>
+    <string name="lunaris_battery_type_message">5500 mAh</string>
+    <string name="lunaris_screen_message">AMOLED 120Hz</string>
+</resources>

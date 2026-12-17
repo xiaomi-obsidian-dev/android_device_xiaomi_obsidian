@@ -5,3 +5,5 @@
 
 r_dir_file(system_app, sysfs_therm)
 allow system_app proc_stat:file r_file_perms;
+
+rw_dir_file(system_app, vendor_sysfs_displayfeature)

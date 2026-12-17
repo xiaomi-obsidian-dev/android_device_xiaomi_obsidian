@@ -13,7 +13,9 @@ $(call inherit-product, device/xiaomi/obsidian/device.mk)
 # MiuiCamera
 $(call inherit-product-if-exists, device/xiaomi/obsidian-miuicamera/device.mk)
 
+LUNARIS_BUILD_TYPE := UNOFFICIAL
 TARGET_CUSTOM_UDFPS := true
+PRODUCT_PRODUCT_PROPERTIES += ro.lunaris.maintainer=Ripp3r
 
 # Inherit some common LineageOS stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)

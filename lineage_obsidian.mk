@@ -13,6 +13,7 @@ $(call inherit-product, device/xiaomi/obsidian/device.mk)
 # MiuiCamera
 $(call inherit-product-if-exists, device/xiaomi/obsidian-miuicamera/device.mk)
 
+WITH_GMS ?= false
 LUNARIS_BUILD_TYPE := UNOFFICIAL
 TARGET_CUSTOM_UDFPS := true
 PRODUCT_PRODUCT_PROPERTIES += ro.lunaris.maintainer=Ripp3r

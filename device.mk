@@ -292,6 +292,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     ObsidianParts
 
+# XiaomiParts
+PRODUCT_PACKAGES += \
+    XiaomiParts
+
 # USB
 PRODUCT_PACKAGES += \
     android.hardware.usb-service.mediatek \

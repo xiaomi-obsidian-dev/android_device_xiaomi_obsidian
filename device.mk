@@ -332,8 +332,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/etc/init.touch.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.touch.rc
 
 # Kernel
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)-kernel/kernel:kernel
+PRODUCT_SOURCE_ROOT_DIRS += -kernel/xiaomi/zenith
 
 # Recovery
 PRODUCT_COPY_FILES += \

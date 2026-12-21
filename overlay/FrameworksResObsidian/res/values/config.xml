@@ -337,4 +337,6 @@
     <bool name="config_sf_limitedAlpha">true</bool>
 
     <item name="config_highResTaskSnapshotScale" format="float" type="dimen">0.7</item>
+
+    <bool name="config_enableBurnInProtection">true</bool>
 </resources>

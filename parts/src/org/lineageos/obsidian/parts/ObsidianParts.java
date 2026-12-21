@@ -6,6 +6,7 @@
 package org.lineageos.obsidian.parts;
 
 import android.app.Application;
+import android.content.ContentResolver;
 import android.database.ContentObserver;
 import android.hardware.biometrics.BiometricStateListener;
 import android.hardware.fingerprint.FingerprintManager;
@@ -17,10 +18,6 @@ import android.os.RemoteException;
 import android.os.ServiceManager;
 import android.provider.Settings;
 import android.util.Log;
-
-import lineageos.providers.LineageSettings;
-
-import vendor.lineage.health.FastChargeMode;
 
 /** Drives the Xiaomi vendor services the way MIUI does. */
 public class ObsidianParts extends Application {
@@ -38,6 +35,8 @@ public class ObsidianParts extends Application {
     private static final int TOUCH_SET_MODE_VALUE = 9;
     private static final int TOUCH_ID = 0;
     private static final int TOUCH_MODE_DOUBLE_TAP = 14;
+
+    private static final int FAST_CHARGE = 2;
 
     private final BiometricStateListener mListener = new BiometricStateListener() {
         @Override
@@ -89,10 +88,17 @@ public class ObsidianParts extends Application {
 
     // Lineage defaults to the fastest mode, which runs this phone hot
     private void setDefaultChargingSpeed() {
-        if (LineageSettings.System.getString(
-                getContentResolver(), LineageSettings.System.FAST_CHARGE_MODE) == null) {
-            LineageSettings.System.putInt(getContentResolver(),
-                    LineageSettings.System.FAST_CHARGE_MODE, FastChargeMode.FAST_CHARGE);
+        try {
+            Class<?> system = Class.forName("lineageos.providers.LineageSettings$System");
+            String key = (String) system.getField("FAST_CHARGE_MODE").get(null);
+            ContentResolver resolver = getContentResolver();
+            if (system.getMethod("getString", ContentResolver.class, String.class)
+                    .invoke(null, resolver, key) == null) {
+                system.getMethod("putInt", ContentResolver.class, String.class, int.class)
+                        .invoke(null, resolver, key, FAST_CHARGE);
+            }
+        } catch (ReflectiveOperationException e) {
+            Log.i(TAG, "No Lineage charging speed setting");
         }
     }
 

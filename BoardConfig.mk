@@ -118,7 +118,10 @@ BOARD_INCLUDE_RECOVERY_RAMDISK_IN_VENDOR_BOOT := true
 # Kernel
 TARGET_NO_KERNEL_OVERRIDE := true
 KERNEL_PATH := $(DEVICE_PATH)-kernel
-TARGET_PREBUILT_KERNEL := $(KERNEL_PATH)/kernel
+ZENITH_PATH := kernel/xiaomi/zenith
+TARGET_KERNEL_SOURCE := $(ZENITH_PATH)/common
+ZENITH_OUT := $(OUT_DIR)/zenith
+TARGET_PREBUILT_KERNEL := $(ZENITH_OUT)/dist/Image.lz4
 
 # DTB and DTBO
 BOARD_PREBUILT_DTBIMAGE_DIR := $(KERNEL_PATH)/dtb
@@ -155,9 +158,6 @@ BOARD_DO_NOT_STRIP_VENDOR_RAMDISK_MODULES := true
 BOARD_VENDOR_KERNEL_MODULES := $(wildcard $(KERNEL_PATH)/modules/vendor_dlkm/*.ko)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PATH)/modules/vendor_dlkm/modules.load))
 BOARD_DO_NOT_STRIP_VENDOR_MODULES := true
-
-BOARD_SYSTEM_KERNEL_MODULES := $(wildcard $(KERNEL_PATH)/modules/system_dlkm/*.ko)
-BOARD_SYSTEM_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PATH)/modules/system_dlkm/modules.load))
 
 # Verified Boot
 BOARD_AVB_ENABLE := true

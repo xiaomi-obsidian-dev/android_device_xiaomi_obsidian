@@ -10,8 +10,3 @@ allow charge_speed vendor_data_file:dir search;
 allow charge_speed charge_speed_data_file:file r_file_perms;
 allow charge_speed sysfs_batteryinfo:dir search;
 allow charge_speed sysfs_batteryinfo:file rw_file_perms;
-
-# Charging control in Settings
-allow hal_lineage_health_default charge_speed_data_file:file rw_file_perms;
-allow hal_lineage_health_default sysfs_batteryinfo:dir search;
-allow hal_lineage_health_default sysfs_batteryinfo:file rw_file_perms;

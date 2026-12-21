@@ -73,9 +73,11 @@ PRODUCT_PACKAGES += \
     android.hardware.health-service.mediatek-recovery
 
 # Charging speed
+ifneq ($(wildcard hardware/lineage/interfaces/health),)
 PRODUCT_PACKAGES += \
     charge_speed \
     vendor.lineage.health-service.default
+endif
 
 # Keymint
 PRODUCT_PACKAGES += \

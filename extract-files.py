@@ -48,7 +48,7 @@ blob_fixups: blob_fixups_user_type = {
     'product/etc/displayconfig/display_id_4627039422300187648.xml': blob_fixup()
         .regex_replace('<value>0.001709819</value>', '<value>0.0039</value>'),
     'system_ext/lib64/libsink.so': blob_fixup()
-        .add_needed('libaudioclient_shim.so'),
+        .add_needed('libshim_sink.so'),
     'system_ext/lib64/libmtk_vt_service.so': blob_fixup()
         .add_needed('libshim_vtservice.so')
         .binary_regex_replace(b'\x00\x8e\x80\x52', b'\x00\xc0\x80\x52'),

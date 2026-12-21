@@ -20,6 +20,15 @@ cc_library_shared {
 }
 
 cc_library_shared {
+    name: "libshim_sink",
+    srcs: ["shim_sink.cpp"],
+    shared_libs: ["libaudioclient"],
+    header_libs: ["libmedia_headers"],
+    compile_multilib: "64",
+    system_ext_specific: true,
+}
+
+cc_library_shared {
     name: "libshim_udf",
     srcs: ["shim_udf.cpp"],
     shared_libs: ["libunwindstack"],

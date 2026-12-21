@@ -227,7 +227,7 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, hardware/mediatek/frameworks/mediatek-frameworks.mk)
 
 PRODUCT_PACKAGES += \
-    libaudioclient_shim:64 \
+    libshim_sink \
     libshim_vtservice
 
 PRODUCT_COPY_FILES += \

@@ -4,3 +4,6 @@ allow mtk_hal_camera persist_data_file:dir search;
 allow mtk_hal_camera persist_data_file:file r_file_perms;
 
 set_prop(mtk_hal_camera, vendor_xiaomi_camera_prop)
+
+allow mtk_hal_camera camera_vendor_data_file:dir create_dir_perms;
+allow mtk_hal_camera camera_vendor_data_file:file create_file_perms;

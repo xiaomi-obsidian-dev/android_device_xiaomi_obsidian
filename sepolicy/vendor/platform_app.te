@@ -4,3 +4,6 @@ binder_call(platform_app, hal_touchfeature_xiaomi_default)
 
 allow platform_app vendor_hal_fingerprint_xiaomi_service:service_manager find;
 binder_call(platform_app, hal_fingerprint_default)
+
+allow platform_app camera_vendor_data_file:dir create_dir_perms;
+allow platform_app camera_vendor_data_file:file create_file_perms;

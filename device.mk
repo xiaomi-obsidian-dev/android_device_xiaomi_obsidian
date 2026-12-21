@@ -144,7 +144,7 @@ PRODUCT_PACKAGES += \
     libstagefright_foundation.vendor \
     libtinyalsa.vendor \
     libtinyalsav2.vendor \
-    libtinycompress \
+    libtinycompress:64 \
     libtinyxml2.vendor \
     libutils.vendor \
     libutilscallstack.vendor \

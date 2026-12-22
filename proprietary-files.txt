@@ -431,6 +431,8 @@ vendor/etc/vintf/manifest/mtk_lbs_service.xml
 vendor/etc/vintf/manifest/mtkgnss-batching.xml
 vendor/lib64/hw/vendor.mediatek.hardware.gnss-impl.so
 vendor/lib64/hw/vendor.mediatek.hardware.gnss.batching-impl.so
+vendor/lib64/hw/gps.default.so
+vendor/lib64/hw/mtkgeofence.default.so
 vendor/lib64/libhfmanager.so
 vendor/lib64/libmipc.so
 vendor/lib64/libmtkproperty.so

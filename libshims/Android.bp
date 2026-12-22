@@ -11,7 +11,10 @@ cc_library_shared {
         "libnativebase_headers",
         "libsystem_headers",
     ],
-    shared_libs: ["libnativewindow"],
+    shared_libs: [
+        "libnativewindow",
+        "libutils",
+    ],
     compile_multilib: "64",
     vendor: true,
 }

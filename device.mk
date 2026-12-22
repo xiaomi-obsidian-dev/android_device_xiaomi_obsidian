@@ -297,6 +297,13 @@ PRODUCT_PACKAGES += \
     TetheringResObsidian \
     WifiResObsidian
 
+# WebView
+ifeq ($(TARGET_BUILD_GAPPS),true)
+PRODUCT_PACKAGES += \
+    FrameworksOverlayVanilla \
+    TrichromeWebViewDualArch
+endif
+
 # Parts
 PRODUCT_PACKAGES += \
     ObsidianParts

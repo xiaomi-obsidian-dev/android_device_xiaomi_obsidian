@@ -4,4 +4,5 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_obsidian.mk
+    $(LOCAL_DIR)/lineage_obsidian.mk \
+    $(LOCAL_DIR)/uwu_obsidian.mk

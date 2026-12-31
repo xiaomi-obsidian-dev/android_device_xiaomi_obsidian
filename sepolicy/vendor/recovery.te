@@ -1,0 +1,11 @@
+# SPDX-FileCopyrightText: 2026 LightningOS
+# SPDX-License-Identifier: Apache-2.0
+
+recovery_only(`
+  userdebug_or_eng(`
+    permissive recovery;
+    permissive tee;
+    permissive hal_keymint_default;
+    permissive hal_gatekeeper_default;
+  ')
+')

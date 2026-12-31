@@ -32,6 +32,11 @@ on property:sys.recovery.keys=0
     stop recovery-gatekeeper
     stop recovery-keymint
 
+on property:sys.recovery.keys=release
+    stop recovery-gatekeeper
+    stop recovery-keymint
+    stop recovery-tee
+
 service recovery-tee /vendor/bin/tee-supplicant
     user root
     group root

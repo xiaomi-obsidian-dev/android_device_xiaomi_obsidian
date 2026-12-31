@@ -608,7 +608,7 @@ system_ext/lib64/libimsma.so
 system_ext/lib64/libimsma_adapt.so
 system_ext/lib64/libimsma_rtp.so
 system_ext/lib64/libimsma_socketwrapper.so
-system_ext/lib64/libmtk_vt_service.so
+system_ext/lib64/libmtk_vt_service.so;DISABLE_CHECKELF
 system_ext/lib64/libmtk_vt_wrapper.so
 system_ext/lib64/libvt_avsync.so
 system_ext/lib64/libsink.so;MODULE_SUFFIX=_mtk;DISABLE_CHECKELF
@@ -1303,7 +1303,7 @@ vendor/lib64/librhytheyecare.so
 vendor/lib64/libsdr2hdr.so
 vendor/lib64/libsre.so
 vendor/lib64/libtruetone.so
-vendor/lib64/libudf.so
+vendor/lib64/libudf.so;DISABLE_CHECKELF
 vendor/lib64/libvideomode.so
 vendor/lib64/libwa_rtdof.so
 vendor/lib64/mt6789/gc08a8_aac_ultra_mipi_raw_IdxMgr.so;SYMLINK=vendor/lib64/gc08a8_aac_ultra_mipi_raw_IdxMgr.so

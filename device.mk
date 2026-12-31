@@ -339,9 +339,18 @@ PRODUCT_SOURCE_ROOT_DIRS += -kernel/xiaomi/zenith
 
 # Recovery
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6789.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6789.rc \
-    $(foreach f,focaltech_ts_fw_tianma.bin goodix_cfg_group_csot.bin goodix_cfg_group_vsn.bin gt9916_ts_fw_csot.bin gt9916_ts_fw_vsn.bin, \
-        vendor/xiaomi/obsidian/proprietary/vendor/firmware/$(f):$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/$(f))
+    $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6789.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6789.rc
+
+RECOVERY_TOUCH_FIRMWARE := \
+    focaltech_mp_fw_tianma.ini \
+    focaltech_ts_fw_tianma.bin \
+    goodix_cfg_group_csot.bin \
+    goodix_cfg_group_vsn.bin \
+    gt9916_ts_fw_csot.bin \
+    gt9916_ts_fw_vsn.bin
+
+PRODUCT_COPY_FILES += \
+    $(foreach f,$(RECOVERY_TOUCH_FIRMWARE),vendor/xiaomi/obsidian/proprietary/vendor/firmware/$(f):$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/$(f))
 
 # Power
 PRODUCT_PACKAGES += \

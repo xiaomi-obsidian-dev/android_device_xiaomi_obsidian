@@ -159,7 +159,7 @@ PRODUCT_PACKAGES += \
     libdynamicsprocessingaidl \
     libenvreverbsw \
     libequalizersw \
-    liberasersw \
+    liberaser \
     libextensioneffect \
     libhapticgeneratoraidl \
     libloudnessenhanceraidl \

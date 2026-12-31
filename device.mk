@@ -339,7 +339,11 @@ PRODUCT_SOURCE_ROOT_DIRS += -kernel/xiaomi/zenith
 
 # Recovery
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6789.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6789.rc
+    $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6789.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6789.rc \
+    $(LOCAL_PATH)/configs/vintf/recovery_manifest.xml:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/vintf/manifest/recovery_keys.xml
+
+PRODUCT_PACKAGES += \
+    libvndksupport.recovery
 
 RECOVERY_TOUCH_FIRMWARE := \
     focaltech_mp_fw_tianma.ini \

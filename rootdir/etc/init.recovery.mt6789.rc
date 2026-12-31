@@ -1,5 +1,6 @@
 #
 # SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-FileCopyrightText: 2026 LightningOS
 # SPDX-License-Identifier: Apache-2.0
 #
 
@@ -7,3 +8,44 @@ on init
     setprop sys.usb.configfs 1
     setprop sys.usb.controller "musb-hdrc"
     setprop sys.usb.ffs.aio_compat 0
+
+on init
+    setprop ro.recovery.decrypt true
+    mkdir /mnt/vendor
+    mkdir /mnt/vendor/persist
+
+on property:sys.recovery.keys=1 && property:init.svc.recovery-tee=
+    mkdir /data/vendor
+    mkdir /data/vendor/mitee
+    mount none /vendor/real/bin /vendor/bin bind
+    mount none /vendor/real/lib64 /vendor/lib64 bind
+    mount none /vendor/real/mitee /vendor/mitee bind
+    mount ext4 /dev/block/by-name/persist /mnt/vendor/persist nosuid nodev noatime
+    setprop ro.hardware.gatekeeper mitee
+    start recovery-tee
+
+on property:sys.recovery.keys=1 && property:init.svc.recovery-tee=running
+    start recovery-keymint
+    start recovery-gatekeeper
+
+on property:sys.recovery.keys=0
+    stop recovery-gatekeeper
+    stop recovery-keymint
+
+service recovery-tee /vendor/bin/tee-supplicant
+    user root
+    group root
+    disabled
+    setenv LD_LIBRARY_PATH /system/lib64:/vendor/lib64:/vendor/lib64/hw
+
+service recovery-keymint /vendor/bin/hw/android.hardware.security.keymint@4.0-service.mitee
+    user root
+    group root drmrpc
+    disabled
+    setenv LD_LIBRARY_PATH /system/lib64:/vendor/lib64:/vendor/lib64/hw
+
+service recovery-gatekeeper /vendor/bin/hw/android.hardware.gatekeeper-service.mitee
+    user root
+    group root
+    disabled
+    setenv LD_LIBRARY_PATH /system/lib64:/vendor/lib64:/vendor/lib64/hw

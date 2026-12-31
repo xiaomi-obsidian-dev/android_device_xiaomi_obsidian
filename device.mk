@@ -6,6 +6,9 @@
 # Inherit proprietary blobs
 $(call inherit-product, vendor/xiaomi/obsidian/obsidian-vendor.mk)
 
+# Fingerprint
+TARGET_HAS_UDFPS := true
+
 # A/B
 PRODUCT_PACKAGES += \
     checkpoint_gc \

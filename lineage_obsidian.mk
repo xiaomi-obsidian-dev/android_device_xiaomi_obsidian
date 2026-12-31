@@ -1,5 +1,6 @@
 #
 # SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-FileCopyrightText: 2026 LightningOS
 # SPDX-License-Identifier: Apache-2.0
 #
 
@@ -15,6 +16,10 @@ $(call inherit-product-if-exists, device/xiaomi/obsidian-miuicamera/device.mk)
 
 # Inherit some common LineageOS stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+
+# Lightning OS
+WITH_GMS := false
+LIGHTNINGOS_MAINTAINER := Ripp3r
 
 PRODUCT_NAME := lineage_obsidian
 PRODUCT_DEVICE := obsidian
